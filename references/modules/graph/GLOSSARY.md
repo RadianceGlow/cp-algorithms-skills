@@ -1,0 +1,51 @@
+# graph / 图论
+
+每条为官方英文标题及人工整理的中文检索词；以原文为准。
+
+- 广度优先搜索 BFS — [Breadth First Search](../../docs/graph/breadth-first-search.md) — `breadth-first-search`
+- 深度优先搜索 DFS — [Depth First Search](../../docs/graph/depth-first-search.md) — `depth-first-search`
+- 连通分量 — [Finding Connected Components](../../docs/graph/search-for-connected-components.md) — `search-for-connected-components`
+- 桥 割边 — [Finding Bridges in O(N+M)](../../docs/graph/bridge-searching.md) — `bridge-searching`
+- 在线找桥 — [Finding Bridges Online](../../docs/graph/bridge-searching-online.md) — `bridge-searching-online`
+- 割点 — [Finding Articulation Points in O(N+M)](../../docs/graph/cutpoints.md) — `cutpoints`
+- 强连通分量 SCC 与缩点图 — [Strongly Connected Components and Condensation Graph](../../docs/graph/strongly-connected-components.md) — `strongly-connected-components`
+- 强定向 — [Strong Orientation](../../docs/graph/strong-orientation.md) — `strong-orientation`
+- Dijkstra 单源最短路 — [Dijkstra - finding shortest paths from given vertex](../../docs/graph/dijkstra.md) — `dijkstra`
+- 稀疏图 Dijkstra — [Dijkstra on sparse graphs](../../docs/graph/dijkstra_sparse.md) — `dijkstra_sparse`
+- Bellman-Ford 负权最短路 — [Bellman-Ford - finding shortest paths with negative weights](../../docs/graph/bellman_ford.md) — `bellman_ford`
+- 0-1 BFS — [0-1 BFS](../../docs/graph/01_bfs.md) — `01_bfs`
+- D’Esopo-Pape 算法 — [D´Esopo-Pape algorithm](../../docs/graph/desopo_pape.md) — `desopo_pape`
+- Floyd-Warshall 全源最短路 — [Floyd-Warshall - finding all shortest paths](../../docs/graph/all-pair-shortest-path-floyd-warshall.md) — `all-pair-shortest-path-floyd-warshall`
+- 固定长度路径计数与最短路 — [Number of paths of fixed length / Shortest paths of fixed length](../../docs/graph/fixed_length_paths.md) — `fixed_length_paths`
+- Prim 最小生成树 — [Minimum Spanning Tree - Prim's Algorithm](../../docs/graph/mst_prim.md) — `mst_prim`
+- Kruskal 最小生成树 — [Minimum Spanning Tree - Kruskal](../../docs/graph/mst_kruskal.md) — `mst_kruskal`
+- Kruskal 与并查集 — [Minimum Spanning Tree - Kruskal with Disjoint Set Union](../../docs/graph/mst_kruskal_with_dsu.md) — `mst_kruskal_with_dsu`
+- 次小生成树 — [Second best Minimum Spanning Tree - Using Kruskal and Lowest Common Ancestor](../../docs/graph/second_best_mst.md) — `second_best_mst`
+- Kirchhoff 矩阵树定理 — [Kirchhoff Theorem](../../docs/graph/kirchhoff-theorem.md) — `kirchhoff-theorem`
+- Prüfer 编码 — [Prüfer code](../../docs/graph/pruefer_code.md) — `pruefer_code`
+- 判环与找环 — [Checking a graph for acyclicity and finding a cycle in O(M)](../../docs/graph/finding-cycle.md) — `finding-cycle`
+- 负环检测 — [Finding a Negative Cycle in the Graph](../../docs/graph/finding-negative-cycle-in-graph.md) — `finding-negative-cycle-in-graph`
+- 欧拉路径 — [Eulerian Path](../../docs/graph/euler_path.md) — `euler_path`
+- 最近公共祖先 LCA — [Lowest Common Ancestor](../../docs/graph/lca.md) — `lca`
+- 倍增 LCA — [Lowest Common Ancestor - Binary Lifting](../../docs/graph/lca_binary_lifting.md) — `lca_binary_lifting`
+- Farach-Colton 与 Bender LCA — [Lowest Common Ancestor - Farach-Colton and Bender algorithm](../../docs/graph/lca_farachcoltonbender.md) — `lca_farachcoltonbender`
+- 通过 LCA 求 RMQ — [Solve RMQ by finding LCA](../../docs/graph/rmq_linear.md) — `rmq_linear`
+- Tarjan 离线 LCA — [Lowest Common Ancestor - Tarjan's off-line algorithm](../../docs/graph/lca_tarjan.md) — `lca_tarjan`
+- Ford-Fulkerson 与 Edmonds-Karp 最大流 — [Maximum flow - Ford-Fulkerson and Edmonds-Karp](../../docs/graph/edmonds_karp.md) — `edmonds_karp`
+- 推送重贴标签最大流 — [Maximum flow - Push-relabel algorithm](../../docs/graph/push-relabel.md) — `push-relabel`
+- 改进推送重贴标签 — [Maximum flow - Push-relabel algorithm improved](../../docs/graph/push-relabel-faster.md) — `push-relabel-faster`
+- Dinic 最大流 — [Maximum flow - Dinic's algorithm](../../docs/graph/dinic.md) — `dinic`
+- MPM 最大流 — [Maximum flow - MPM algorithm](../../docs/graph/mpm.md) — `mpm`
+- 有上下界的流 — [Flows with demands](../../docs/graph/flow_with_demands.md) — `flow_with_demands`
+- 最小费用流 — [Minimum-cost flow](../../docs/graph/min_cost_flow.md) — `min_cost_flow`
+- 分配问题 — [Assignment problem](../../docs/graph/Assignment-problem-min-flow.md) — `Assignment-problem-min-flow`
+- Stoer-Wagner 最小割 — [Minimum cut - Stoer-Wagner algorithm](../../docs/graph/stoer_wagner_mincut.md) — `stoer_wagner_mincut`
+- 二分图判定 — [Bipartite Graph Check](../../docs/graph/bipartite-check.md) — `bipartite-check`
+- Kuhn 二分图最大匹配 — [Kuhn's Algorithm - Maximum Bipartite Matching](../../docs/graph/kuhn_maximum_bipartite_matching.md) — `kuhn_maximum_bipartite_matching`
+- 匈牙利算法 — [Hungarian Algorithm](../../docs/graph/hungarian-algorithm.md) — `hungarian-algorithm`
+- 拓扑排序 — [Topological Sorting](../../docs/graph/topological-sort.md) — `topological-sort`
+- 边连通度与点连通度 — [Edge connectivity / Vertex connectivity](../../docs/graph/edge_vertex_connectivity.md) — `edge_vertex_connectivity`
+- 树上染色 — [Tree painting](../../docs/graph/tree_painting.md) — `tree_painting`
+- 2-SAT — [2-SAT](../../docs/graph/2SAT.md) — `2SAT`
+- 树链剖分 HLD — [Heavy-light decomposition](../../docs/graph/hld.md) — `hld`
+- 点分治 重心分解 — [Centroid decomposition](../../docs/graph/centroid_decomposition.md) — `centroid_decomposition`

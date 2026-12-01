@@ -1,0 +1,887 @@
+# 练习题链接 / Practice links
+
+从含 Problem / Practice / Exercise / Task 的章节抽取外部链接，可能包含题解或参考资料；不包含远程题面。离线使用时优先读取本文。
+
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L252 — UVa 1230 - MODEX: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3671`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L253 — UVa 374 - Big Mod: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=310`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L254 — UVa 11029 - Leading and Trailing: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1970`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L255 — Codeforces - Parking Lot: `http://codeforces.com/problemset/problem/630/I`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L256 — leetcode - Count good numbers: `https://leetcode.com/problems/count-good-numbers/`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L257 — Codechef - Chef and Riffles: `https://www.codechef.com/JAN221B/problems/RIFFLES`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L258 — Codeforces - Decoding Genome: `https://codeforces.com/contest/222/problem/E`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L259 — Codeforces - Neural Network Country: `https://codeforces.com/contest/852/problem/B`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L260 — Codeforces - Magic Gems: `https://codeforces.com/problemset/problem/1117/D`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L261 — SPOJ - The last digit: `http://www.spoj.com/problems/LASTDIG/`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L262 — SPOJ - Locker: `http://www.spoj.com/problems/LOCKER/`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L263 — LA - 3722 Jewel-eating Monsters: `https://vjudge.net/problem/UVALive-3722`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L264 — SPOJ - Just add it: `http://www.spoj.com/problems/ZSUM/`
+- [Binary Exponentiation](docs/algebra/binary-exp.md) L265 — Codeforces - Stairs and Lines: `https://codeforces.com/contest/498/problem/E`
+- [Euclidean algorithm for computing the greatest common divisor](docs/algebra/euclid-algorithm.md) L128 — CSAcademy - Greatest Common Divisor: `https://csacademy.com/contest/archive/task/gcd/`
+- [Euclidean algorithm for computing the greatest common divisor](docs/algebra/euclid-algorithm.md) L129 — Codeforces 1916B - Two Divisors: `https://codeforces.com/contest/1916/problem/B`
+- [Extended Euclidean Algorithm](docs/algebra/extended-euclid-algorithm.md) L133 — UVA - 10104 - Euclid Problem: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1045`
+- [Extended Euclidean Algorithm](docs/algebra/extended-euclid-algorithm.md) L134 — GYM - (J) Once Upon A Time: `http://codeforces.com/gym/100963`
+- [Extended Euclidean Algorithm](docs/algebra/extended-euclid-algorithm.md) L135 — UVA - 12775 - Gift Dilemma: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4628`
+- [Linear Diophantine Equations](docs/algebra/linear-diophantine-equation.md) L224 — Spoj - Crucial Equation: `http://www.spoj.com/problems/CEQU/`
+- [Linear Diophantine Equations](docs/algebra/linear-diophantine-equation.md) L225 — SGU 106: `http://codeforces.com/problemsets/acmsguru/problem/99999/106`
+- [Linear Diophantine Equations](docs/algebra/linear-diophantine-equation.md) L226 — Codeforces - Ebony and Ivory: `http://codeforces.com/contest/633/problem/A`
+- [Linear Diophantine Equations](docs/algebra/linear-diophantine-equation.md) L227 — Codechef - Get AC in one go: `https://www.codechef.com/problems/COPR16G`
+- [Linear Diophantine Equations](docs/algebra/linear-diophantine-equation.md) L228 — LightOj - Solutions to an equation: `http://www.lightoj.com/volume_showproblem.php?problem=1306`
+- [Linear Diophantine Equations](docs/algebra/linear-diophantine-equation.md) L229 — Atcoder - F - S = 1: `https://atcoder.jp/contests/abc340/tasks/abc340_f`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L280 — SPOJ - Euclid Algorithm Revisited: `http://www.spoj.com/problems/MAIN74/`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L281 — SPOJ - Fibonacci Sum: `http://www.spoj.com/problems/FIBOSUM/`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L282 — HackerRank - Is Fibo: `https://www.hackerrank.com/challenges/is-fibo/problem`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L283 — Project Euler - Even Fibonacci numbers: `https://www.hackerrank.com/contests/projecteuler/challenges/euler002/problem`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L284 — DMOJ - Fibonacci Sequence: `https://dmoj.ca/problem/fibonacci`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L285 — DMOJ - Fibonacci Sequence (Harder): `https://dmoj.ca/problem/fibonacci2`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L286 — DMOJ UCLV - Numbered sequence of pencils: `https://dmoj.uclv.edu.cu/problem/secnum`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L287 — DMOJ UCLV - Fibonacci 2D: `https://dmoj.uclv.edu.cu/problem/fibonacci`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L288 — DMOJ UCLV - fibonacci calculation: `https://dmoj.uclv.edu.cu/problem/fibonaccicalculatio`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L289 — LightOJ -  Number Sequence: `https://lightoj.com/problem/number-sequence`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L290 — Codeforces - C. Fibonacci: `https://codeforces.com/problemset/gymProblem/102644/C`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L291 — Codeforces - A. Hexadecimal's theorem: `https://codeforces.com/problemset/problem/199/A`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L292 — Codeforces - B. Blackboard Fibonacci: `https://codeforces.com/problemset/problem/217/B`
+- [Fibonacci Numbers](docs/algebra/fibonacci-numbers.md) L293 — Codeforces - E. Fibonacci Number: `https://codeforces.com/problemset/problem/193/E`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L259 — Leetcode - Four Divisors: `https://leetcode.com/problems/four-divisors/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L260 — Leetcode - Count Primes: `https://leetcode.com/problems/count-primes/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L261 — Leetcode - Closest Prime Numbers in Range: `https://leetcode.com/problems/closest-prime-numbers-in-range/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L262 — SPOJ - Printing Some Primes: `http://www.spoj.com/problems/TDPRIMES/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L263 — SPOJ - A Conjecture of Paul Erdos: `http://www.spoj.com/problems/HS08PAUL/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L264 — SPOJ - Primal Fear: `http://www.spoj.com/problems/VECTAR8/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L265 — SPOJ - Primes Triangle (I): `http://www.spoj.com/problems/PTRI/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L266 — Codeforces - Almost Prime: `http://codeforces.com/contest/26/problem/A`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L267 — Codeforces - Sherlock And His Girlfriend: `http://codeforces.com/contest/776/problem/B`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L268 — SPOJ - Namit in Trouble: `http://www.spoj.com/problems/NGIRL/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L269 — SPOJ - Bazinga!: `http://www.spoj.com/problems/DCEPC505/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L270 — Project Euler - Prime pair connection: `https://www.hackerrank.com/contests/projecteuler/challenges/euler134`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L271 — SPOJ - N-Factorful: `http://www.spoj.com/problems/NFACTOR/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L272 — SPOJ - Binary Sequence of Prime Numbers: `http://www.spoj.com/problems/BSPRIME/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L273 — UVA 11353 - A Different Kind of Sorting: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2338`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L274 — SPOJ - Prime Generator: `http://www.spoj.com/problems/PRIME1/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L275 — SPOJ - Printing some primes (hard): `http://www.spoj.com/problems/PRIMES2/`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L276 — Codeforces - Nodbach Problem: `https://codeforces.com/problemset/problem/17/A`
+- [Sieve of Eratosthenes](docs/algebra/sieve-of-eratosthenes.md) L277 — Codeforces - Colliders: `https://codeforces.com/problemset/problem/154/B`
+- [Primality tests](docs/algebra/primality_tests.md) L198 — SPOJ - Prime or Not: `https://www.spoj.com/problems/PON/`
+- [Primality tests](docs/algebra/primality_tests.md) L199 — Project euler - Investigating a Prime Pattern: `https://projecteuler.net/problem=146`
+- [Euler's totient function](docs/algebra/phi-function.md) L235 — SPOJ #4141 "Euler Totient Function" [Difficulty: CakeWalk]: `http://www.spoj.com/problems/ETF/`
+- [Euler's totient function](docs/algebra/phi-function.md) L236 — UVA #10179 "Irreducible Basic Fractions" [Difficulty: Easy]: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1120`
+- [Euler's totient function](docs/algebra/phi-function.md) L237 — UVA #10299 "Relatives" [Difficulty: Easy]: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1240`
+- [Euler's totient function](docs/algebra/phi-function.md) L238 — UVA #11327 "Enumerating Rational Numbers" [Difficulty: Medium]: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2302`
+- [Euler's totient function](docs/algebra/phi-function.md) L239 — TIMUS #1673 "Admission to Exam" [Difficulty: High]: `http://acm.timus.ru/problem.aspx?space=1&num=1673`
+- [Euler's totient function](docs/algebra/phi-function.md) L240 — UVA 10990 - Another New Function: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1931`
+- [Euler's totient function](docs/algebra/phi-function.md) L241 — Codechef - Golu and Sweetness: `https://www.codechef.com/problems/COZIE`
+- [Euler's totient function](docs/algebra/phi-function.md) L242 — SPOJ - LCM Sum: `http://www.spoj.com/problems/LCMSUM/`
+- [Euler's totient function](docs/algebra/phi-function.md) L243 — GYM - Simple Calculations  (F): `http://codeforces.com/gym/100975`
+- [Euler's totient function](docs/algebra/phi-function.md) L244 — UVA 13132 - Laser Mirrors: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=5043`
+- [Euler's totient function](docs/algebra/phi-function.md) L245 — SPOJ - GCDEX: `http://www.spoj.com/problems/GCDEX/`
+- [Euler's totient function](docs/algebra/phi-function.md) L246 — UVA 12995 - Farey Sequence: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4878`
+- [Euler's totient function](docs/algebra/phi-function.md) L247 — SPOJ - Totient in Permutation (easy): `http://www.spoj.com/problems/TIP1/`
+- [Euler's totient function](docs/algebra/phi-function.md) L248 — LOJ - Mathematically Hard: `http://lightoj.com/volume_showproblem.php?problem=1007`
+- [Euler's totient function](docs/algebra/phi-function.md) L249 — SPOJ - Totient Extreme: `http://www.spoj.com/problems/DCEPCA03/`
+- [Euler's totient function](docs/algebra/phi-function.md) L250 — SPOJ - Playing with GCD: `http://www.spoj.com/problems/NAJPWG/`
+- [Euler's totient function](docs/algebra/phi-function.md) L251 — SPOJ - G Force: `http://www.spoj.com/problems/DCEPC12G/`
+- [Euler's totient function](docs/algebra/phi-function.md) L252 — SPOJ - Smallest Inverse Euler Totient Function: `http://www.spoj.com/problems/INVPHI/`
+- [Euler's totient function](docs/algebra/phi-function.md) L253 — Codeforces - Power Tower: `http://codeforces.com/problemset/problem/906/D`
+- [Euler's totient function](docs/algebra/phi-function.md) L254 — Kattis - Exponial: `https://open.kattis.com/problems/exponial`
+- [Euler's totient function](docs/algebra/phi-function.md) L255 — LeetCode - 372. Super Pow: `https://leetcode.com/problems/super-pow/`
+- [Euler's totient function](docs/algebra/phi-function.md) L256 — Codeforces - The Holmes Children: `http://codeforces.com/problemset/problem/776/E`
+- [Euler's totient function](docs/algebra/phi-function.md) L257 — Codeforces - Small GCD: `https://codeforces.com/contest/1900/problem/D`
+- [Number of divisors / sum of divisors](docs/algebra/divisors.md) L127 — SPOJ - COMDIV: `https://www.spoj.com/problems/COMDIV/`
+- [Number of divisors / sum of divisors](docs/algebra/divisors.md) L128 — SPOJ - DIVSUM: `https://www.spoj.com/problems/DIVSUM/`
+- [Number of divisors / sum of divisors](docs/algebra/divisors.md) L129 — SPOJ - DIVSUM2: `https://www.spoj.com/problems/DIVSUM2/`
+- [Modular Inverse](docs/algebra/module-inverse.md) L161 — UVa 11904 - One Unit Machine: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3055`
+- [Modular Inverse](docs/algebra/module-inverse.md) L162 — Hackerrank - Longest Increasing Subsequence Arrays: `https://www.hackerrank.com/contests/world-codesprint-5/challenges/longest-increasing-subsequence-arrays`
+- [Modular Inverse](docs/algebra/module-inverse.md) L163 — Codeforces 300C - Beautiful Numbers: `http://codeforces.com/problemset/problem/300/C`
+- [Modular Inverse](docs/algebra/module-inverse.md) L164 — Codeforces 622F - The Sum of the k-th Powers: `http://codeforces.com/problemset/problem/622/F`
+- [Modular Inverse](docs/algebra/module-inverse.md) L165 — Codeforces 717A - Festival Organization: `http://codeforces.com/problemset/problem/717/A`
+- [Modular Inverse](docs/algebra/module-inverse.md) L166 — Codeforces 896D - Nephren Runs a Cinema: `http://codeforces.com/problemset/problem/896/D`
+- [Chinese Remainder Theorem](docs/algebra/chinese-remainder-theorem.md) L228 — Google Code Jam - Golf Gophers: `https://github.com/google/coding-competitions-archive/blob/main/codejam/2019/round_1a/golf_gophers/statement.pdf`
+- [Chinese Remainder Theorem](docs/algebra/chinese-remainder-theorem.md) L229 — Hackerrank - Number of sequences: `https://www.hackerrank.com/contests/w22/challenges/number-of-sequences`
+- [Chinese Remainder Theorem](docs/algebra/chinese-remainder-theorem.md) L230 — Codeforces - Remainders Game: `http://codeforces.com/problemset/problem/687/B`
+- [Discrete Log](docs/algebra/discrete-log.md) L219 — Spoj - Power Modulo Inverted: `http://www.spoj.com/problems/MOD/`
+- [Discrete Log](docs/algebra/discrete-log.md) L220 — Topcoder - SplittingFoxes3: `https://community.topcoder.com/stat?c=problem_statement&pm=14386&rd=16801`
+- [Discrete Log](docs/algebra/discrete-log.md) L221 — CodeChef - Inverse of a Function: `https://www.codechef.com/problems/INVXOR/`
+- [Discrete Log](docs/algebra/discrete-log.md) L222 — Hard Equation: `https://codeforces.com/gym/101853/problem/G`
+- [Discrete Log](docs/algebra/discrete-log.md) L223 — CodeChef - Chef and Modular Sequence: `https://www.codechef.com/problems/CHEFMOD`
+- [Discrete Root](docs/algebra/discrete-root.md) L148 — Codeforces - Lunar New Year and a Recursive Sequence: `https://codeforces.com/contest/1106/problem/F`
+- [Balanced Ternary](docs/algebra/balanced-ternary.md) L84 — Topcoder SRM 604, Div1-250: `http://community.topcoder.com/stat?c=problem_statement&pm=12917&rd=15837`
+- [Gray code](docs/algebra/gray-code.md) L74 — reference: `https://cses.fi/problemset/task/2205`
+- [Gray code](docs/algebra/gray-code.md) L75 — reference: `http://codeforces.com/problemsets/acmsguru/problem/99999/249`
+- [Bit manipulation](docs/algebra/bit-manipulation.md) L258 — Codeforces - Raising Bacteria: `https://codeforces.com/problemset/problem/579/A`
+- [Bit manipulation](docs/algebra/bit-manipulation.md) L259 — Codeforces - Fedor and New Game: `https://codeforces.com/problemset/problem/467/B`
+- [Bit manipulation](docs/algebra/bit-manipulation.md) L260 — Codeforces - And Then There Were K: `https://codeforces.com/problemset/problem/1527/A`
+- [Enumerating submasks of a bitmask](docs/algebra/all-submasks.md) L75 — Atcoder - Close Group: `https://atcoder.jp/contests/abc187/tasks/abc187_f`
+- [Enumerating submasks of a bitmask](docs/algebra/all-submasks.md) L76 — Codeforces - Nuclear Fusion: `http://codeforces.com/problemset/problem/71/E`
+- [Enumerating submasks of a bitmask](docs/algebra/all-submasks.md) L77 — Codeforces - Sandy and Nuts: `http://codeforces.com/problemset/problem/599/E`
+- [Enumerating submasks of a bitmask](docs/algebra/all-submasks.md) L78 — Uva 1439 - Exclusive Access 2: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4185`
+- [Enumerating submasks of a bitmask](docs/algebra/all-submasks.md) L79 — UVa 11825 - Hackers' Crackdown: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2925`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L196 — UVA - How Many Fibs?: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1124`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L197 — UVA - Product: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1047`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L198 — UVA - Maximum Sub-sequence Product: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=728`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L199 — SPOJ - Fast Multiplication: `http://www.spoj.com/problems/MUL/en/`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L200 — SPOJ - GCD2: `http://www.spoj.com/problems/GCD2/`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L201 — UVA - Division: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1024`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L202 — UVA - Fibonacci Freeze: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=436`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L203 — UVA - Krakovia: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1866`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L204 — UVA - Simplifying Fractions: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1755`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L205 — UVA - 500!: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=564`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L206 — Hackerrank - Factorial digit sum: `https://www.hackerrank.com/contests/projecteuler/challenges/euler020/problem`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L207 — UVA - Immortal Rabbits: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4803`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L208 — SPOJ - 0110SS: `http://www.spoj.com/problems/IWGBS/`
+- [Arbitrary-Precision Arithmetic](docs/algebra/big-integer.md) L209 — Codeforces - Notepad: `http://codeforces.com/contest/17/problem/D`
+- [Fast Fourier transform](docs/algebra/fft.md) L653 — SPOJ - POLYMUL: `http://www.spoj.com/problems/POLYMUL/`
+- [Fast Fourier transform](docs/algebra/fft.md) L654 — SPOJ - MAXMATCH: `http://www.spoj.com/problems/MAXMATCH/`
+- [Fast Fourier transform](docs/algebra/fft.md) L655 — SPOJ - ADAMATCH: `http://www.spoj.com/problems/ADAMATCH/`
+- [Fast Fourier transform](docs/algebra/fft.md) L656 — Codeforces - Yet Another String Matching Problem: `http://codeforces.com/problemset/problem/954/I`
+- [Fast Fourier transform](docs/algebra/fft.md) L657 — Codeforces - Lightsabers (hard): `http://codeforces.com/problemset/problem/958/F3`
+- [Fast Fourier transform](docs/algebra/fft.md) L658 — Codeforces - Running Competition: `https://codeforces.com/contest/1398/problem/G`
+- [Fast Fourier transform](docs/algebra/fft.md) L659 — Kattis - A+B Problem: `https://open.kattis.com/problems/aplusb`
+- [Fast Fourier transform](docs/algebra/fft.md) L660 — Kattis - K-Inversions: `https://open.kattis.com/problems/kinversions`
+- [Fast Fourier transform](docs/algebra/fft.md) L661 — Codeforces - Dasha and cyclic table: `http://codeforces.com/contest/754/problem/E`
+- [Fast Fourier transform](docs/algebra/fft.md) L662 — CodeChef - Expected Number of Customers: `https://www.codechef.com/COOK112A/problems/MMNN01`
+- [Fast Fourier transform](docs/algebra/fft.md) L663 — CodeChef - Power Sum: `https://www.codechef.com/SEPT19A/problems/PSUM`
+- [Fast Fourier transform](docs/algebra/fft.md) L664 — Codeforces - Centroid Probabilities: `https://codeforces.com/problemset/problem/1667/E`
+- [Operations on polynomials and series](docs/algebra/polynomial.md) L488 — CodeChef - RNG: `https://www.codechef.com/problems/RNG`
+- [Operations on polynomials and series](docs/algebra/polynomial.md) L489 — CodeForces - Basis Change: `https://codeforces.com/gym/102129/problem/D`
+- [Operations on polynomials and series](docs/algebra/polynomial.md) L490 — CodeForces - Permutant: `https://codeforces.com/gym/102129/problem/G`
+- [Operations on polynomials and series](docs/algebra/polynomial.md) L491 — CodeForces - Medium Hadron Collider: `https://codeforces.com/gym/102129/problem/C`
+- [Continued fractions](docs/algebra/continued-fractions.md) L896 — Timus - Crime and Punishment: `https://timus.online/problem.aspx?space=1&num=1430`
+- [Continued fractions](docs/algebra/continued-fractions.md) L940 — June Challenge 2017 - Euler Sum: `https://www.codechef.com/problems/ES`
+- [Continued fractions](docs/algebra/continued-fractions.md) L992 — NAIPC 2019 - It's a Mod, Mod, Mod, Mod World: `https://open.kattis.com/problems/itsamodmodmodmodworld`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1014 — Library Checker - Sum of Floor of Linear: `https://judge.yosupo.jp/problem/sum_of_floor_of_linear`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1070 — OKC 2 - From Modular to Rational: `https://codeforces.com/gym/102354/problem/I`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1106 — UVa OJ - Continued Fractions: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=775`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1107 — ProjectEuler+ #64: Odd period square roots: `https://www.hackerrank.com/contests/projecteuler/challenges/euler064/problem`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1108 — Codeforces Round #184 (Div. 2) - Continued Fractions: `https://codeforces.com/contest/305/problem/B`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1109 — Codeforces Round #201 (Div. 1) - Doodle Jump: `https://codeforces.com/contest/346/problem/E`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1110 — Codeforces Round #325 (Div. 1) - Alice, Bob, Oranges and Apples: `https://codeforces.com/contest/585/problem/C`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1111 — POJ Founder Monthly Contest 2008.03.16 - A Modular Arithmetic Challenge: `http://poj.org/problem?id=3530`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1112 — 2019 Multi-University Training Contest 5 - fraction: `http://acm.hdu.edu.cn/showproblem.php?pid=6624`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1113 — SnackDown 2019 Elimination Round - Election Bait: `https://www.codechef.com/SNCKEL19/problems/EBAIT`
+- [Continued fractions](docs/algebra/continued-fractions.md) L1114 — Code Jam 2019 round 2 - Continued Fraction: `https://github.com/google/coding-competitions-archive/blob/main/codejam/2019/round_2/new_elements_part_2/statement.pdf`
+- [Minimum Stack / Minimum Queue](docs/data_structures/stack_queue_modification.md) L189 — Queries with Fixed Length: `https://www.hackerrank.com/challenges/queries-with-fixed-length/problem`
+- [Minimum Stack / Minimum Queue](docs/data_structures/stack_queue_modification.md) L190 — Sliding Window Minimum: `https://cses.fi/problemset/task/3221`
+- [Minimum Stack / Minimum Queue](docs/data_structures/stack_queue_modification.md) L191 — Binary Land: `https://www.codechef.com/MAY20A/problems/BINLAND`
+- [Sparse Table](docs/data_structures/sparse-table.md) L157 — SPOJ - RMQSQ: `http://www.spoj.com/problems/RMQSQ/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L158 — SPOJ - THRBL: `http://www.spoj.com/problems/THRBL/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L159 — Codechef - MSTICK: `https://www.codechef.com/problems/MSTICK`
+- [Sparse Table](docs/data_structures/sparse-table.md) L160 — Codechef - SEAD: `https://www.codechef.com/problems/SEAD`
+- [Sparse Table](docs/data_structures/sparse-table.md) L161 — Codeforces - CGCDSSQ: `http://codeforces.com/contest/475/problem/D`
+- [Sparse Table](docs/data_structures/sparse-table.md) L162 — Codeforces - R2D2 and Droid Army: `http://codeforces.com/problemset/problem/514/D`
+- [Sparse Table](docs/data_structures/sparse-table.md) L163 — Codeforces - Maximum of Maximums of Minimums: `http://codeforces.com/problemset/problem/872/B`
+- [Sparse Table](docs/data_structures/sparse-table.md) L164 — SPOJ - Miraculous: `http://www.spoj.com/problems/TNVFC1M/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L165 — DevSkill - Multiplication Interval (archived): `http://web.archive.org/web/20200922003506/https://devskill.com/CodingProblems/ViewProblem/19`
+- [Sparse Table](docs/data_structures/sparse-table.md) L166 — Codeforces - Animals and Puzzles: `http://codeforces.com/contest/713/problem/D`
+- [Sparse Table](docs/data_structures/sparse-table.md) L167 — Codeforces - Trains and Statistics: `http://codeforces.com/contest/675/problem/E`
+- [Sparse Table](docs/data_structures/sparse-table.md) L168 — SPOJ - Postering: `http://www.spoj.com/problems/POSTERIN/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L169 — SPOJ - Negative Score: `http://www.spoj.com/problems/RPLN/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L170 — SPOJ - A Famous City: `http://www.spoj.com/problems/CITY2/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L171 — SPOJ - Diferencija: `http://www.spoj.com/problems/DIFERENC/`
+- [Sparse Table](docs/data_structures/sparse-table.md) L172 — Codeforces - Turn off the TV: `http://codeforces.com/contest/863/problem/E`
+- [Sparse Table](docs/data_structures/sparse-table.md) L173 — Codeforces - Map: `http://codeforces.com/contest/15/problem/D`
+- [Sparse Table](docs/data_structures/sparse-table.md) L174 — Codeforces - Awards for Contestants: `http://codeforces.com/contest/873/problem/E`
+- [Sparse Table](docs/data_structures/sparse-table.md) L175 — Codeforces - Longest Regular Bracket Sequence: `http://codeforces.com/contest/5/problem/C`
+- [Sparse Table](docs/data_structures/sparse-table.md) L176 — CSES - Static Range Minimum Queries: `https://cses.fi/problemset/task/1647`
+- [Sparse Table](docs/data_structures/sparse-table.md) L177 — Codeforces - Array Stabilization (GCD version): `http://codeforces.com/problemset/problem/1547/F`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L588 — TIMUS - Anansi's Cobweb: `http://acm.timus.ru/problem.aspx?space=1&num=1671`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L589 — Codeforces - Roads not only in Berland: `http://codeforces.com/contest/25/problem/D`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L590 — TIMUS - Parity: `http://acm.timus.ru/problem.aspx?space=1&num=1003`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L591 — SPOJ - Strange Food Chain: `http://www.spoj.com/problems/CHAIN/`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L592 — SPOJ - COLORFUL ARRAY: `https://www.spoj.com/problems/CLFLARR/`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L593 — SPOJ - Consecutive Letters: `https://www.spoj.com/problems/CONSEC/`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L594 — Toph - Unbelievable Array: `https://toph.co/p/unbelievable-array`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L595 — HackerEarth - Lexicographically minimal string: `https://www.hackerearth.com/practice/data-structures/disjoint-data-strutures/basics-of-disjoint-data-structures/practice-problems/algorithm/lexicographically-minimal-string-6edc1406/description/`
+- [Disjoint Set Union](docs/data_structures/disjoint_set_union.md) L596 — HackerEarth - Fight in Ninja World: `https://www.hackerearth.com/practice/algorithms/graphs/breadth-first-search/practice-problems/algorithm/containers-of-choclates-1/`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L239 — Codeforces - Kuriyama Mirai's Stones: `https://codeforces.com/problemset/problem/433/B`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L240 — Codeforces - Another Problem about Beautiful Pairs: `https://codeforces.com/contest/2197/problem/D`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L241 — UVA - 12003 - Array Transformer: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3154`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L242 — UVA - 11990 Dynamic Inversion: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3141`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L243 — SPOJ - Give Away: `http://www.spoj.com/problems/GIVEAWAY/`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L244 — Codeforces - Till I Collapse: `http://codeforces.com/contest/786/problem/C`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L245 — Codeforces - Destiny: `http://codeforces.com/contest/840/problem/D`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L246 — Codeforces - Holes: `http://codeforces.com/contest/13/problem/E`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L247 — Codeforces - XOR and Favorite Number: `https://codeforces.com/problemset/problem/617/E`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L248 — Codeforces - Powerful array: `http://codeforces.com/problemset/problem/86/D`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L249 — SPOJ - DQUERY: `https://www.spoj.com/problems/DQUERY`
+- [Sqrt Decomposition](docs/data_structures/sqrt_decomposition.md) L250 — Codeforces - Robin Hood Archery: `https://codeforces.com/contest/2014/problem/H`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1177 — SPOJ - KQUERY: `http://www.spoj.com/problems/KQUERY/`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1178 — Codeforces - The Brega Game: `https://codeforces.com/gym/106667/problem/J`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1179 — Codeforces - Xenia and Bit Operations: `https://codeforces.com/problemset/problem/339/D`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1180 — UVA 11402 - Ahoy, Pirates!: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2397`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1181 — SPOJ - GSS3: `http://www.spoj.com/problems/GSS3/`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1182 — Codeforces - Sereja And Brackets: `https://codeforces.com/contest/380/problem/C`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1183 — Codeforces - Distinct Characters Queries: `https://codeforces.com/problemset/problem/1234/D`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1184 — Codeforces - Knight Tournament: `https://codeforces.com/contest/356/problem/A`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1185 — Codeforces - Ant colony: `https://codeforces.com/contest/474/problem/F`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1186 — Codeforces - Drazil and Park: `https://codeforces.com/contest/515/problem/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1187 — Codeforces - Circular RMQ: `https://codeforces.com/problemset/problem/52/C`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1188 — Codeforces - Lucky Array: `https://codeforces.com/contest/121/problem/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1189 — Codeforces - The Child and Sequence: `https://codeforces.com/contest/438/problem/D`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1190 — Codeforces - DZY Loves Fibonacci Numbers: `https://codeforces.com/contest/446/problem/C`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1191 — Codeforces - Alphabet Permutations: `https://codeforces.com/problemset/problem/610/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1192 — Codeforces - Eyes Closed: `https://codeforces.com/problemset/problem/895/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1193 — Codeforces - Kefa and Watch: `https://codeforces.com/problemset/problem/580/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1194 — Codeforces - A Simple Task: `https://codeforces.com/problemset/problem/558/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1195 — Codeforces - SUM and REPLACE: `https://codeforces.com/problemset/problem/920/F`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1196 — Codeforces - XOR on Segment: `https://codeforces.com/problemset/problem/242/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1197 — Codeforces - Please, another Queries on Array?: `https://codeforces.com/problemset/problem/1114/F`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1198 — COCI - Deda: `https://oj.uz/problem/view/COCI17_deda`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1199 — Codeforces - The Untended Antiquity: `https://codeforces.com/problemset/problem/869/E`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1200 — CSES - Hotel Queries: `https://cses.fi/problemset/task/1143`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1201 — CSES - Polynomial Queries: `https://cses.fi/problemset/task/1736`
+- [Segment Tree](docs/data_structures/segment_tree.md) L1202 — CSES - Range Updates and Sums: `https://cses.fi/problemset/task/1735`
+- [Treap](docs/data_structures/treap.md) L420 — SPOJ - Ada and Aphids: `http://www.spoj.com/problems/ADAAPHID/`
+- [Treap](docs/data_structures/treap.md) L421 — SPOJ - Ada and Harvest: `http://www.spoj.com/problems/ADACROP/`
+- [Treap](docs/data_structures/treap.md) L422 — Codeforces - Radio Stations: `http://codeforces.com/contest/762/problem/E`
+- [Treap](docs/data_structures/treap.md) L423 — SPOJ - Ghost Town: `http://www.spoj.com/problems/COUNT1IT/`
+- [Treap](docs/data_structures/treap.md) L424 — SPOJ - Arrangement Validity: `http://www.spoj.com/problems/IITWPC4D/`
+- [Treap](docs/data_structures/treap.md) L425 — SPOJ - All in One: `http://www.spoj.com/problems/ALLIN1/`
+- [Treap](docs/data_structures/treap.md) L426 — Codeforces - Dog Show: `http://codeforces.com/contest/847/problem/D`
+- [Treap](docs/data_structures/treap.md) L427 — Codeforces - Yet Another Array Queries Problem: `http://codeforces.com/contest/863/problem/D`
+- [Treap](docs/data_structures/treap.md) L428 — SPOJ - Mean of Array: `http://www.spoj.com/problems/MEANARR/`
+- [Treap](docs/data_structures/treap.md) L429 — SPOJ - TWIST: `http://www.spoj.com/problems/TWIST/`
+- [Treap](docs/data_structures/treap.md) L430 — SPOJ - KOILINE: `http://www.spoj.com/problems/KOILINE/`
+- [Treap](docs/data_structures/treap.md) L431 — CodeChef - The Prestige: `https://www.codechef.com/problems/PRESTIGE`
+- [Treap](docs/data_structures/treap.md) L432 — Codeforces - T-Shirts: `https://codeforces.com/contest/702/problem/F`
+- [Treap](docs/data_structures/treap.md) L433 — Codeforces - Wizards and Roads: `https://codeforces.com/problemset/problem/167/D`
+- [Treap](docs/data_structures/treap.md) L434 — Codeforces - Yaroslav and Points: `https://codeforces.com/contest/295/problem/E`
+- [Treap](docs/data_structures/treap.md) L435 — Codeforces - KiaKio and Energy Intervals: `https://codeforces.com/contest/2268/problem/C`
+- [Sqrt Tree](docs/data_structures/sqrt-tree.md) L351 — CodeChef - SEGPROD: `https://www.codechef.com/NOV17/problems/SEGPROD`
+- [Deleting from a data structure in O(T(n) log n)](docs/data_structures/deleting_in_log_n.md) L155 — Codeforces - Connect and Disconnect: `https://codeforces.com/gym/100551/problem/A`
+- [Deleting from a data structure in O(T(n) log n)](docs/data_structures/deleting_in_log_n.md) L156 — Codeforces - Addition on Segments: `https://codeforces.com/contest/981/problem/E`
+- [Deleting from a data structure in O(T(n) log n)](docs/data_structures/deleting_in_log_n.md) L157 — Codeforces - Extending Set of Points: `https://codeforces.com/contest/1140/problem/F`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L153 — LeetCode - 1137. N-th Tribonacci Number: `https://leetcode.com/problems/n-th-tribonacci-number/description/`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L154 — LeetCode - 118. Pascal's Triangle: `https://leetcode.com/problems/pascals-triangle/description/`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L155 — LeetCode - 1025. Divisor Game: `https://leetcode.com/problems/divisor-game/description/`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L156 — Codeforces - Vacations: `https://codeforces.com/problemset/problem/699/C`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L157 — Codeforces - Hard problem: `https://codeforces.com/problemset/problem/706/C`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L158 — Codeforces - Zuma: `https://codeforces.com/problemset/problem/607/b`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L159 — LeetCode - 221. Maximal Square: `https://leetcode.com/problems/maximal-square/description/`
+- [Introduction to Dynamic Programming](docs/dynamic_programming/intro-to-dp.md) L160 — LeetCode - 1039. Minimum Score Triangulation of Polygon: `https://leetcode.com/problems/minimum-score-triangulation-of-polygon/description/`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L12 — [USACO07 Dec] Charm Bracelet: `https://www.acmicpc.net/problem/6144`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L188 — Atcoder: Knapsack-1: `https://atcoder.jp/contests/dp/tasks/dp_d`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L189 — Atcoder: Knapsack-2: `https://atcoder.jp/contests/dp/tasks/dp_e`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L190 — LeetCode - 494. Target Sum: `https://leetcode.com/problems/target-sum`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L191 — LeetCode - 416. Partition Equal Subset Sum: `https://leetcode.com/problems/partition-equal-subset-sum`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L192 — LeetCode - 474. Ones and Zeroes: `https://leetcode.com/problems/ones-and-zeroes`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L193 — CSES: Book Shop II: `https://cses.fi/problemset/task/1159`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L194 — DMOJ: Knapsack-3: `https://dmoj.ca/problem/knapsack`
+- [Knapsack Problem](docs/dynamic_programming/knapsack.md) L195 — DMOJ: Knapsack-4: `https://dmoj.ca/problem/knapsack4`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L369 — ACMSGURU - "North-East": `http://codeforces.com/problemsets/acmsguru/problem/99999/521`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L370 — Codeforces - LCIS: `http://codeforces.com/problemset/problem/10/D`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L371 — Codeforces - Tourist: `http://codeforces.com/contest/76/problem/F`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L372 — SPOJ - DOSA: `https://www.spoj.com/problems/DOSA/`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L373 — SPOJ - HMLIS: `https://www.spoj.com/problems/HMLIS/`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L374 — SPOJ - ONEXLIS: `https://www.spoj.com/problems/ONEXLIS/`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L375 — SPOJ - SUPPER: `http://www.spoj.com/problems/SUPPER/`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L376 — Topcoder - AutoMarket: `https://community.topcoder.com/stat?c=problem_statement&pm=3937&rd=6532`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L377 — Topcoder - BridgeArrangement: `https://community.topcoder.com/stat?c=problem_statement&pm=2967&rd=5881`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L378 — Topcoder - IntegerSequence: `https://community.topcoder.com/stat?c=problem_statement&pm=5922&rd=8075`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L379 — UVA - Back To Edit Distance: `https://onlinejudge.org/external/127/12747.pdf`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L380 — UVA - Happy Birthday: `https://onlinejudge.org/external/120/12002.pdf`
+- [Longest increasing subsequence](docs/dynamic_programming/longest_increasing_subsequence.md) L381 — UVA - Tiling Up Blocks: `https://onlinejudge.org/external/11/1196.pdf`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L113 — AtCoder - Yakiniku Restaurants: `https://atcoder.jp/contests/arc067/tasks/arc067_d`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L114 — CodeForces - Ciel and Gondolas: `https://codeforces.com/contest/321/problem/E`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L115 — CodeForces - Levels And Regions: `https://codeforces.com/problemset/problem/673/E`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L116 — CodeForces - Partition Game: `https://codeforces.com/contest/1527/problem/E`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L117 — CodeForces - The Bakery: `https://codeforces.com/problemset/problem/834/D`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L118 — CodeForces - Yet Another Minimization Problem: `https://codeforces.com/contest/868/problem/F`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L119 — Codechef - CHEFAOR: `https://www.codechef.com/problems/CHEFAOR`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L120 — CodeForces - GUARDS: `https://codeforces.com/gym/103536/problem/A`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L121 — Hackerrank - Guardians of the Lunatics: `https://www.hackerrank.com/contests/ioi-2014-practice-contest-2/challenges/guardians-lunatics-ioi14`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L122 — Hackerrank - Mining: `https://www.hackerrank.com/contests/world-codesprint-5/challenges/mining`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L123 — Kattis - Money (ACM ICPC World Finals 2017): `https://open.kattis.com/problems/money`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L124 — SPOJ - ADAMOLD: `https://www.spoj.com/problems/ADAMOLD/`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L125 — SPOJ - LARMY: `https://www.spoj.com/problems/LARMY/`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L126 — SPOJ - NKLEAVES: `https://www.spoj.com/problems/NKLEAVES/`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L127 — Timus - Bicolored Horses: `https://acm.timus.ru/problem.aspx?space=1&num=1167`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L128 — USACO - Circular Barn: `https://usaco.org/index.php?page=viewproblem2&cpid=626`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L129 — UVA - Arranging Heaps: `https://onlinejudge.org/external/125/12524.pdf`
+- [Divide and Conquer DP](docs/dynamic_programming/divide-and-conquer-dp.md) L130 — UVA - Naming Babies: `https://onlinejudge.org/external/125/12594.pdf`
+- [Knuth's Optimization](docs/dynamic_programming/knuth-optimization.md) L186 — UVA - Cutting Sticks: `https://onlinejudge.org/external/100/10003.pdf`
+- [Knuth's Optimization](docs/dynamic_programming/knuth-optimization.md) L187 — UVA - Prefix Codes: `https://onlinejudge.org/external/120/12057.pdf`
+- [Knuth's Optimization](docs/dynamic_programming/knuth-optimization.md) L188 — SPOJ - Breaking String: `https://www.spoj.com/problems/BRKSTRNG/`
+- [Knuth's Optimization](docs/dynamic_programming/knuth-optimization.md) L189 — UVA - Optimal Binary Search Tree: `https://onlinejudge.org/external/103/10304.pdf`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L73 — UVA 10359 - Tiling: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1300`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L74 — UVA 10918 - Tri Tiling: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1859`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L75 — SPOJ GNY07H (Four Tiling): `https://www.spoj.com/problems/GNY07H/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L76 — SPOJ M5TILE (Five Tiling): `https://www.spoj.com/problems/M5TILE/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L77 — SPOJ MNTILE (MxN Tiling): `https://www.spoj.com/problems/MNTILE/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L78 — SPOJ DOJ1: `https://www.spoj.com/problems/DOJ1/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L79 — SPOJ DOJ2: `https://www.spoj.com/problems/DOJ2/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L80 — SPOJ BTCODE_J: `https://www.spoj.com/problems/BTCODE_J/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L81 — SPOJ PBOARD: `https://www.spoj.com/problems/PBOARD/`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L82 — ACM HDU 4285 - Circuits: `http://acm.hdu.edu.cn/showproblem.php?pid=4285`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L83 — LiveArchive 4608 - Mosaic: `https://vjudge.net/problem/UVALive-4608`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L84 — Timus 1519 - Formula 1: `https://acm.timus.ru/problem.aspx?space=1&num=1519`
+- [Dynamic Programming on Broken Profile. Problem "Parquet"](docs/dynamic_programming/profile-dynamics.md) L85 — Codeforces Parquet: `https://codeforces.com/problemset/problem/26/C`
+- [String Hashing](docs/string/string-hashing.md) L208 — Good Substrings - Codeforces: `https://codeforces.com/contest/271/problem/D`
+- [String Hashing](docs/string/string-hashing.md) L209 — A Needle in the Haystack - SPOJ: `http://www.spoj.com/problems/NHAY/`
+- [String Hashing](docs/string/string-hashing.md) L210 — String Hashing - Kattis: `https://open.kattis.com/problems/hashing`
+- [String Hashing](docs/string/string-hashing.md) L211 — Double Profiles - Codeforces: `http://codeforces.com/problemset/problem/154/C`
+- [String Hashing](docs/string/string-hashing.md) L212 — Password - Codeforces: `http://codeforces.com/problemset/problem/126/B`
+- [String Hashing](docs/string/string-hashing.md) L213 — SUB_PROB - SPOJ: `http://www.spoj.com/problems/SUB_PROB/`
+- [String Hashing](docs/string/string-hashing.md) L214 — INSQ15_A: `https://www.codechef.com/problems/INSQ15_A`
+- [String Hashing](docs/string/string-hashing.md) L215 — SPOJ - Ada and Spring Cleaning: `http://www.spoj.com/problems/ADACLEAN/`
+- [String Hashing](docs/string/string-hashing.md) L216 — GYM - Text Editor: `http://codeforces.com/gym/101466/problem/E`
+- [String Hashing](docs/string/string-hashing.md) L217 — 12012 - Detection of Extraterrestrial: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3163`
+- [String Hashing](docs/string/string-hashing.md) L218 — Codeforces - Games on a CD: `http://codeforces.com/contest/727/problem/E`
+- [String Hashing](docs/string/string-hashing.md) L219 — UVA 11855 - Buzzwords: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2955`
+- [String Hashing](docs/string/string-hashing.md) L220 — Codeforces - Santa Claus and a Palindrome: `http://codeforces.com/contest/752/problem/D`
+- [String Hashing](docs/string/string-hashing.md) L221 — Codeforces - String Compression: `http://codeforces.com/contest/825/problem/F`
+- [String Hashing](docs/string/string-hashing.md) L222 — Codeforces - Palindromic Characteristics: `http://codeforces.com/contest/835/problem/D`
+- [String Hashing](docs/string/string-hashing.md) L223 — SPOJ - Test: `http://www.spoj.com/problems/CF25E/`
+- [String Hashing](docs/string/string-hashing.md) L224 — Codeforces - Palindrome Degree: `http://codeforces.com/contest/7/problem/D`
+- [String Hashing](docs/string/string-hashing.md) L225 — Codeforces - Deletion of Repeats: `http://codeforces.com/contest/19/problem/C`
+- [String Hashing](docs/string/string-hashing.md) L226 — HackerRank - Gift Boxes: `https://www.hackerrank.com/contests/womens-codesprint-5/challenges/gift-boxes`
+- [Rabin-Karp for String Matching](docs/string/rabin-karp.md) L52 — SPOJ - Pattern Find: `http://www.spoj.com/problems/NAJPF/`
+- [Rabin-Karp for String Matching](docs/string/rabin-karp.md) L53 — Codeforces - Good Substrings: `http://codeforces.com/problemset/problem/271/D`
+- [Rabin-Karp for String Matching](docs/string/rabin-karp.md) L54 — Codeforces - Palindromic characteristics: `https://codeforces.com/problemset/problem/835/D`
+- [Rabin-Karp for String Matching](docs/string/rabin-karp.md) L55 — Leetcode - Longest Duplicate Substring: `https://leetcode.com/problems/longest-duplicate-substring/`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L384 — UVA # 455 "Periodic Strings": `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=396`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L385 — UVA # 11022 "String Factoring": `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1963`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L386 — UVA # 11452 "Dancing the Cheeky-Cheeky": `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2447`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L387 — UVA 12604 - Caesar Cipher: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4282`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L388 — UVA 12467 - Secret Word: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3911`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L389 — UVA 11019 - Matrix Matcher: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1960`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L390 — SPOJ - Pattern Find: `http://www.spoj.com/problems/NAJPF/`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L391 — SPOJ - A Needle in the Haystack: `https://www.spoj.com/problems/NHAY/`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L392 — Codeforces - Anthem of Berland: `http://codeforces.com/contest/808/problem/G`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L393 — Codeforces - MUH and Cube Walls: `http://codeforces.com/problemset/problem/471/D`
+- [Prefix function - Knuth-Morris-Pratt](docs/string/prefix-function.md) L394 — Codeforces - Prefixes and Suffixes: `https://codeforces.com/contest/432/problem/D`
+- [Z-function](docs/string/z-function.md) L207 — CSES - Finding Borders: `https://cses.fi/problemset/task/1732`
+- [Z-function](docs/string/z-function.md) L208 — eolymp - Blocks of string: `https://www.eolymp.com/en/problems/1309`
+- [Z-function](docs/string/z-function.md) L209 — Codeforces - Password [Difficulty: Easy]: `http://codeforces.com/problemset/problem/126/B`
+- [Z-function](docs/string/z-function.md) L210 — UVA # 455 "Periodic Strings" [Difficulty: Medium]: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=396`
+- [Z-function](docs/string/z-function.md) L211 — UVA # 11022 "String Factoring" [Difficulty: Medium]: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1963`
+- [Z-function](docs/string/z-function.md) L212 — UVa 11475 - Extend to Palindrome: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2470`
+- [Z-function](docs/string/z-function.md) L213 — LA 6439 - Pasti Pas!: `https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=588&page=show_problem&problem=4450`
+- [Z-function](docs/string/z-function.md) L214 — Codechef - Chef and Strings: `https://www.codechef.com/problems/CHSTR`
+- [Z-function](docs/string/z-function.md) L215 — Codeforces - Prefixes and Suffixes: `http://codeforces.com/problemset/problem/432/D`
+- [Z-function](docs/string/z-function.md) L216 — Codeforces - "a" String Problem: `https://codeforces.com/problemset/problem/1984/D`
+- [Aho-Corasick algorithm](docs/string/aho_corasick.md) L272 — UVA #11590 - Prefix Lookup: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2637`
+- [Aho-Corasick algorithm](docs/string/aho_corasick.md) L273 — UVA #11171 - SMS: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2112`
+- [Aho-Corasick algorithm](docs/string/aho_corasick.md) L274 — UVA #10679 - I Love Strings!!: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620`
+- [Aho-Corasick algorithm](docs/string/aho_corasick.md) L275 — Codeforces - x-prime Substrings: `https://codeforces.com/problemset/problem/1400/F`
+- [Aho-Corasick algorithm](docs/string/aho_corasick.md) L276 — Codeforces - Frequency of String: `http://codeforces.com/problemset/problem/963/D`
+- [Aho-Corasick algorithm](docs/string/aho_corasick.md) L277 — CodeChef - TWOSTRS: `https://www.codechef.com/MAY20A/problems/TWOSTRS`
+- [Suffix Tree](docs/string/suffix-tree-ukkonen.md) L224 — UVA 10679 - I Love Strings!!!: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1620`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L780 — CSES - Finding Patterns: `https://cses.fi/problemset/task/2102`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L781 — CSES - Counting Patterns: `https://cses.fi/problemset/task/2103`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L782 — CSES - String Matching: `https://cses.fi/problemset/task/1753`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L783 — CSES - Patterns Positions: `https://cses.fi/problemset/task/2104`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L784 — CSES - Distinct Substrings: `https://cses.fi/problemset/task/2105`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L785 — CSES - Word Combinations: `https://cses.fi/problemset/task/1731`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L786 — CSES - String Distribution: `https://cses.fi/problemset/task/2110`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L787 — AtCoder - K-th Substring: `https://atcoder.jp/contests/abc097/tasks/arc097_a`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L788 — SPOJ - SUBLEX: `https://www.spoj.com/problems/SUBLEX/`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L789 — Codeforces - Cyclical Quest: `https://codeforces.com/problemset/problem/235/C`
+- [Suffix Automaton](docs/string/suffix-automaton.md) L790 — Codeforces - String: `https://codeforces.com/contest/128/problem/B`
+- [Lyndon factorization](docs/string/lyndon_factorization.md) L127 — UVA #719 - Glass Beads: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=660`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L197 — Library Checker - Enumerate Palindromes: `https://judge.yosupo.jp/problem/enumerate_palindromes`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L198 — Longest Palindrome: `https://cses.fi/problemset/task/1111`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L199 — UVA 11475 - Extend to Palindrome: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=26&page=show_problem&problem=2470`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L200 — GYM - (Q) QueryreuQ: `https://codeforces.com/gym/101806/problem/Q`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L201 — CF - Prefix-Suffix Palindrome: `https://codeforces.com/contest/1326/problem/D2`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L202 — SPOJ - Number of Palindromes: `https://www.spoj.com/problems/NUMOFPAL/`
+- [Manacher's Algorithm - Finding all sub-palindromes in O(N)](docs/string/manacher.md) L203 — Kattis - Palindromes: `https://open.kattis.com/problems/palindromes`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L207 — Spoj - Xor Maximization: `http://www.spoj.com/problems/XMAX/`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L208 — Codechef - Knight Moving: `https://www.codechef.com/SEP12/problems/KNGHTMOV`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L209 — Lightoj - Graph Coloring: `http://lightoj.com/volume_showproblem.php?problem=1279`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L210 — UVA 12910 - Snakes and Ladders: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L211 — TIMUS1042 Central Heating: `http://acm.timus.ru/problem.aspx?space=1&num=1042`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L212 — TIMUS1766 Humpty Dumpty: `http://acm.timus.ru/problem.aspx?space=1&num=1766`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L213 — TIMUS1266 Kirchhoff's Law: `http://acm.timus.ru/problem.aspx?space=1&num=1266`
+- [Gauss & System of Linear Equations](docs/linear_algebra/linear-system-gauss.md) L214 — Codeforces - No game no life: `https://codeforces.com/problemset/problem/1411/G`
+- [Gauss & Determinant](docs/linear_algebra/determinant-gauss.md) L54 — Codeforces - Wizards and Bets: `http://codeforces.com/contest/167/problem/E`
+- [Rank of a matrix](docs/linear_algebra/rank-matrix.md) L60 — TIMUS1041 Nikifor: `http://acm.timus.ru/problem.aspx?space=1&num=1041`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L218 — Codechef - Number of ways: `https://www.codechef.com/LTIME24/problems/NWAYS/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L219 — Codeforces - Curious Array: `http://codeforces.com/problemset/problem/407/C`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L220 — LightOj - Necklaces: `http://www.lightoj.com/volume_showproblem.php?problem=1419`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L221 — HACKEREARTH: Binomial Coefficient: `https://www.hackerearth.com/problem/algorithm/binomial-coefficient-1/description/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L222 — SPOJ - Ada and Teams: `http://www.spoj.com/problems/ADATEAMS/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L223 — SPOJ - Greedy Walking: `http://www.spoj.com/problems/UCV2013E/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L224 — UVa 13214 - The Robot's Grid: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=5137`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L225 — SPOJ - Good Predictions: `http://www.spoj.com/problems/GOODB/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L226 — SPOJ - Card Game: `http://www.spoj.com/problems/HC12/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L227 — SPOJ - Topper Rama Rao: `http://www.spoj.com/problems/HLP_RAMS/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L228 — UVa 13184 - Counting Edges and Graphs: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=5095`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L229 — Codeforces - Anton and School 2: `http://codeforces.com/contest/785/problem/D`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L230 — Codeforces - Bacterial Melee: `http://codeforces.com/contest/760/problem/F`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L231 — Codeforces - Points, Lines and Ready-made Titles: `http://codeforces.com/contest/872/problem/E`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L232 — SPOJ - The Ultimate Riddle: `https://www.spoj.com/problems/DCEPC13D/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L233 — CodeChef - Long Sandwich: `https://www.codechef.com/MAY17/problems/SANDWICH/`
+- [Binomial Coefficients](docs/combinatorics/binomial-coefficients.md) L234 — Codeforces - Placing Jinas: `https://codeforces.com/problemset/problem/1696/E`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L25 — non-isomorphic: `https://en.wikipedia.org/wiki/Graph_isomorphism`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L27 — stack sorted: `https://en.wikipedia.org/wiki/Stack-sortable_permutation`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L28 — non-crossing partitions: `https://en.wikipedia.org/wiki/Noncrossing_partition`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L88 — Codechef - PANSTACK: `https://www.codechef.com/APRIL12/problems/PANSTACK/`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L89 — Spoj - Skyline: `http://www.spoj.com/problems/SKYLINE/`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L90 — UVA - Safe Salutations: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=932`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L91 — Codeforces - How many trees?: `http://codeforces.com/problemset/problem/9/D`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L92 — SPOJ - FUNPROB: `http://www.spoj.com/problems/FUNPROB/`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L93 — LOJ - 1170 - Counting Perfect BST: `http://lightoj.com/volume_showproblem.php?problem=1170`
+- [Catalan Numbers](docs/combinatorics/catalan-numbers.md) L94 — UVA - 12887 - The Soldier's Dilemma: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4752`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L443 — UVA #10325 "The Lottery" [difficulty: low]: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1266`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L444 — UVA #11806 "Cheerleaders" [difficulty: low]: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2906`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L445 — TopCoder SRM 477 "CarelessSecretary" [difficulty: low]: `http://www.topcoder.com/stat?c=problem_statement&pm=10875`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L446 — TopCoder TCHS 16 "Divisibility" [difficulty: low]: `http://community.topcoder.com/stat?c=problem_statement&pm=6658&rd=10068`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L447 — SPOJ #6285 NGM2 , "Another Game With Numbers" [difficulty: low]: `http://www.spoj.com/problems/NGM2/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L448 — TopCoder SRM 382 "CharmingTicketsEasy" [difficulty: medium]: `http://community.topcoder.com/stat?c=problem_statement&pm=8470`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L449 — TopCoder SRM 390 "SetOfPatterns" [difficulty: medium]: `http://www.topcoder.com/stat?c=problem_statement&pm=8307`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L450 — TopCoder SRM 176 "Deranged" [difficulty: medium]: `http://community.topcoder.com/stat?c=problem_statement&pm=2013`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L451 — TopCoder SRM 457 "TheHexagonsDivOne" [difficulty: medium]: `http://community.topcoder.com/stat?c=problem_statement&pm=10702&rd=14144&rm=303184&cr=22697599`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L452 — SPOJ #4191 MSKYCODE "Sky Code" [difficulty: medium]: `http://www.spoj.com/problems/MSKYCODE/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L453 — SPOJ #4168 SQFREE "Square-free integers" [difficulty: medium]: `http://www.spoj.com/problems/SQFREE/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L454 — CodeChef "Count Relations" [difficulty: medium]: `http://www.codechef.com/JAN11/problems/COUNTREL/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L455 — SPOJ - Almost Prime Numbers Again: `http://www.spoj.com/problems/KPRIMESB/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L456 — SPOJ - Find number of Pair of Friends: `http://www.spoj.com/problems/IITKWPCH/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L457 — SPOJ - Balanced Cow Subsets: `http://www.spoj.com/problems/SUBSET/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L458 — SPOJ - EASY MATH [difficulty: medium]: `http://www.spoj.com/problems/EASYMATH/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L459 — SPOJ - MOMOS - FEASTOFPIGS [difficulty: easy]: `https://www.spoj.com/problems/MOMOS/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L460 — Atcoder - Grid 2 [difficulty: easy]: `https://atcoder.jp/contests/dp/tasks/dp_y/`
+- [The Inclusion-Exclusion Principle](docs/combinatorics/inclusion-exclusion.md) L461 — Codeforces - Count GCD: `https://codeforces.com/contest/1750/problem/D`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L270 — CSES - Counting Necklaces: `https://cses.fi/problemset/task/2209`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L271 — CSES - Counting Grids: `https://cses.fi/problemset/task/2210`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L272 — Codeforces - Buildings: `https://codeforces.com/gym/101873/problem/B`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L273 — CS Academy - Cube Coloring: `https://csacademy.com/contest/beta-round-8/task/cube-coloring/`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L274 — Codeforces - Side Transmutations: `https://codeforces.com/contest/1065/problem/E`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L275 — LightOJ - Necklace: `https://vjudge.net/problem/LightOJ-1419`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L276 — POJ - Necklace of Beads: `http://poj.org/problem?id=1286`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L277 — CodeChef - Lucy and Flowers: `https://www.codechef.com/problems/DECORATE`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L278 — HackerRank - Count the Necklaces: `https://www.hackerrank.com/contests/infinitum12/challenges/count-the-necklaces`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L279 — POJ - Magic Bracelet: `http://poj.org/problem?id=2888`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L280 — SPOJ - Sorting Machine: `https://www.spoj.com/problems/SRTMACH/`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L281 — Project Euler - Pizza Toppings: `https://projecteuler.net/problem=281`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L282 — ICPC 2011 SERCP - Alphabet Soup: `https://basecamp.eolymp.com/tr/problems/3064`
+- [Burnside's lemma / Pólya enumeration theorem](docs/combinatorics/burnside.md) L283 — GCPC 2017 - Buildings: `https://basecamp.eolymp.com/en/problems/11615`
+- [Stars and bars](docs/combinatorics/stars_and_bars.md) L78 — Codeforces - Array: `https://codeforces.com/contest/57/problem/C`
+- [Stars and bars](docs/combinatorics/stars_and_bars.md) L79 — Codeforces - Kyoya and Coloured Balls: `https://codeforces.com/problemset/problem/553/A`
+- [Stars and bars](docs/combinatorics/stars_and_bars.md) L80 — Codeforces - Colorful Bricks: `https://codeforces.com/contest/1081/problem/C`
+- [Stars and bars](docs/combinatorics/stars_and_bars.md) L81 — Codeforces - Two Arrays: `https://codeforces.com/problemset/problem/1288/C`
+- [Stars and bars](docs/combinatorics/stars_and_bars.md) L82 — Codeforces - One-Dimensional Puzzle: `https://codeforces.com/contest/1931/problem/G`
+- [Ternary Search](docs/num_methods/ternary_search.md) L99 — Codeforces - New Bakery: `https://codeforces.com/problemset/problem/1978/B`
+- [Ternary Search](docs/num_methods/ternary_search.md) L100 — Codechef - Race time: `https://www.codechef.com/problems/AMCS03`
+- [Ternary Search](docs/num_methods/ternary_search.md) L101 — Hackerearth - Rescuer: `https://www.hackerearth.com/problem/algorithm/rescuer-2d2495cb/`
+- [Ternary Search](docs/num_methods/ternary_search.md) L102 — Spoj - Building Construction: `http://www.spoj.com/problems/KOPC12A/`
+- [Ternary Search](docs/num_methods/ternary_search.md) L103 — Codeforces - Weakness and Poorness: `http://codeforces.com/problemset/problem/578/C`
+- [Ternary Search](docs/num_methods/ternary_search.md) L104 — LOJ - Closest Distance: `http://lightoj.com/volume_showproblem.php?problem=1146`
+- [Ternary Search](docs/num_methods/ternary_search.md) L105 — GYM - Dome of Circus (D): `http://codeforces.com/gym/101309`
+- [Ternary Search](docs/num_methods/ternary_search.md) L106 — UVA - Galactic Taxes: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4898`
+- [Ternary Search](docs/num_methods/ternary_search.md) L107 — GYM - Chasing the Cheetahs (A): `http://codeforces.com/gym/100829`
+- [Ternary Search](docs/num_methods/ternary_search.md) L108 — UVA - 12197 - Trick or Treat: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3349`
+- [Ternary Search](docs/num_methods/ternary_search.md) L109 — SPOJ - Building Construction: `http://www.spoj.com/problems/KOPC12A/`
+- [Ternary Search](docs/num_methods/ternary_search.md) L110 — Codeforces - Devu and his Brother: `https://codeforces.com/problemset/problem/439/D`
+- [Ternary Search](docs/num_methods/ternary_search.md) L111 — Codechef - Is This JEE : `https://www.codechef.com/problems/ICM2003`
+- [Ternary Search](docs/num_methods/ternary_search.md) L112 — Codeforces - Restorer Distance: `https://codeforces.com/contest/1355/problem/E`
+- [Ternary Search](docs/num_methods/ternary_search.md) L113 — TIMUS 1058 Chocolate: `https://acm.timus.ru/problem.aspx?space=1&num=1058`
+- [Ternary Search](docs/num_methods/ternary_search.md) L114 — TIMUS 1436 Billboard: `https://acm.timus.ru/problem.aspx?space=1&num=1436`
+- [Ternary Search](docs/num_methods/ternary_search.md) L115 — TIMUS 1451 Beerhouse Tale: `https://acm.timus.ru/problem.aspx?space=1&num=1451`
+- [Ternary Search](docs/num_methods/ternary_search.md) L116 — TIMUS 1719 Kill the Shaitan-Boss: `https://acm.timus.ru/problem.aspx?space=1&num=1719`
+- [Ternary Search](docs/num_methods/ternary_search.md) L117 — TIMUS 1913 Titan Ruins: Alignment of Forces: `https://acm.timus.ru/problem.aspx?space=1&num=1913`
+- [Newton's method for finding roots](docs/num_methods/roots_newton.md) L110 — UVa 10428 - The Roots: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=16&page=show_problem&problem=1369`
+- [Simulated Annealing](docs/num_methods/simulated_annealing.md) L12 — Travelling Salesman Problem (TSP): `https://en.wikipedia.org/wiki/Travelling_salesman_problem`
+- [Simulated Annealing](docs/num_methods/simulated_annealing.md) L201 — USACO Jan 2017 - Subsequence Reversal: `https://usaco.org/index.php?page=viewproblem2&cpid=698`
+- [Simulated Annealing](docs/num_methods/simulated_annealing.md) L202 — Deltix Summer 2021 - DIY Tree: `https://codeforces.com/contest/1556/problem/H`
+- [Simulated Annealing](docs/num_methods/simulated_annealing.md) L203 — AtCoder Contest Scheduling: `https://atcoder.jp/contests/intro-heuristics/tasks/intro_heuristics_a`
+- [Integration by Simpson's formula](docs/num_methods/simpson-integration.md) L67 — Latin American Regionals 2012 - Environment Protection: `https://matcomgrader.com/problem/9335/environment-protection/`
+- [Check if two segments intersect](docs/geometry/check-segments-intersection.md) L54 — CSES - Line Segment Intersection: `https://cses.fi/problemset/task/2190`
+- [Circle-Line Intersection](docs/geometry/circle-line-intersection.md) L76 — CODECHEF: ANDOOR: `https://www.codechef.com/problems/ANDOOR`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L43 — RadarFinder: `https://community.topcoder.com/stat?c=problem_statement&pm=7766`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L44 — Runaway to a shadow - Codeforces Round #357: `http://codeforces.com/problemset/problem/681/E`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L45 — ASC 1 Problem F "Get out!": `http://codeforces.com/gym/100199/problem/F`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L46 — SPOJ: CIRCINT: `http://www.spoj.com/problems/CIRCINT/`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L47 — UVA - 10301 - Rings and Glue: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1242`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L48 — Codeforces 933C A Colorful Prospect: `https://codeforces.com/problemset/problem/933/C`
+- [Circle-Circle Intersection](docs/geometry/circle-circle-intersection.md) L49 — TIMUS 1429 Biscuits: `https://acm.timus.ru/problem.aspx?space=1&num=1429`
+- [Common tangents to two circles](docs/geometry/tangents-to-two-circles.md) L131 — TIMUS 1163 Chapaev: `https://acm.timus.ru/problem.aspx?space=1&num=1163`
+- [Oriented area of a triangle](docs/geometry/oriented-triangle-area.md) L43 — Codechef - Chef and Polygons: `https://www.codechef.com/problems/CHEFPOLY`
+- [Check if points belong to the convex polygon in O(log N)](docs/geometry/point-in-convex-polygon.md) L123 — SGU253 Theodore Roosevelt: `https://codeforces.com/problemsets/acmsguru/problem/99999/253`
+- [Check if points belong to the convex polygon in O(log N)](docs/geometry/point-in-convex-polygon.md) L124 — Codeforces 55E Very simple problem: `https://codeforces.com/contest/55/problem/E`
+- [Check if points belong to the convex polygon in O(log N)](docs/geometry/point-in-convex-polygon.md) L125 — Codeforces 166B Polygons: `https://codeforces.com/problemset/problem/166/B`
+- [Minkowski sum of convex polygons](docs/geometry/minkowski.md) L113 — Codeforces 87E Mogohu-Rea Idol: `https://codeforces.com/problemset/problem/87/E`
+- [Minkowski sum of convex polygons](docs/geometry/minkowski.md) L114 — Codeforces 1195F Geometers Anonymous Club: `https://codeforces.com/contest/1195/problem/F`
+- [Minkowski sum of convex polygons](docs/geometry/minkowski.md) L115 — TIMUS 1894 Non-Flying Weather: `https://acm.timus.ru/problem.aspx?space=1&num=1894`
+- [Convex hull construction](docs/geometry/convex-hull.md) L193 — Kattis - Convex Hull: `https://open.kattis.com/problems/convexhull`
+- [Convex hull construction](docs/geometry/convex-hull.md) L194 — Kattis - Keep the Parade Safe: `https://open.kattis.com/problems/parade`
+- [Convex hull construction](docs/geometry/convex-hull.md) L195 — Codeforces - I. Birthday: `https://codeforces.com/contest/2172/problem/I`
+- [Convex hull construction](docs/geometry/convex-hull.md) L196 — Latin American Regionals 2006 - Onion Layers: `https://matcomgrader.com/problem/9413/onion-layers/`
+- [Convex hull construction](docs/geometry/convex-hull.md) L197 — Timus 1185: Wall: `http://acm.timus.ru/problem.aspx?space=1&num=1185`
+- [Convex hull construction](docs/geometry/convex-hull.md) L198 — Usaco 2014 January Contest, Gold - Cow Curling: `http://usaco.org/index.php?page=viewproblem2&cpid=382`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L155 — Codebreaker - TROUBLES: `https://codeforces.com/gym/103536/problem/B`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L156 — CS Academy - Squared Ends: `https://csacademy.com/contest/archive/task/squared-ends`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L157 — Codeforces - Escape Through Leaf: `http://codeforces.com/contest/932/problem/F`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L158 — CodeChef - Polynomials: `https://www.codechef.com/NOV17/problems/POLY`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L159 — Codeforces - Kalila and Dimna in the Logging Industry: `https://codeforces.com/problemset/problem/319/C`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L160 — Codeforces - Product Sum: `https://codeforces.com/problemset/problem/631/E`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L161 — Codeforces - Bear and Bowling 4: `https://codeforces.com/problemset/problem/660/F`
+- [Convex hull trick and Li Chao tree](docs/geometry/convex_hull_trick.md) L162 — APIO 2010 - Commando: `https://dmoj.ca/problem/apio10p1`
+- [Search for a pair of intersecting segments](docs/geometry/intersecting_segments.md) L182 — TIMUS 1469 No Smoking!: `https://acm.timus.ru/problem.aspx?space=1&num=1469`
+- [Finding faces of a planar graph](docs/geometry/planar.md) L348 — TIMUS 1664 Pipeline Transportation: `https://acm.timus.ru/problem.aspx?space=1&num=1664`
+- [Finding faces of a planar graph](docs/geometry/planar.md) L349 — TIMUS 1681 Brother Bear's Garden: `https://acm.timus.ru/problem.aspx?space=1&num=1681`
+- [Point location in O(log N)](docs/geometry/point-location.md) L299 — TIMUS 1848 Fly Hunt: `http://acm.timus.ru/problem.aspx?space=1&num=1848&locale=en`
+- [Point location in O(log N)](docs/geometry/point-location.md) L300 — UVA 12310 Point Location: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=297&page=show_problem&problem=3732`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L21 — here: `https://ieeexplore.ieee.org/abstract/document/4567872`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L366 — UVA 10245 "The Closest Pair Problem" [difficulty: low]: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1186`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L367 — SPOJ #8725 CLOPPAIR "Closest Point Pair" [difficulty: low]: `https://www.spoj.com/problems/CLOPPAIR/`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L368 — CODEFORCES Team Olympiad Saratov - 2011 "Minimum amount" [difficulty: medium]: `http://codeforces.com/contest/120/problem/J`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L369 — Google CodeJam 2009 Final "Min Perimeter" [difficulty: medium]: `https://github.com/google/coding-competitions-archive/blob/main/codejam/2009/world_finals/min_perimeter/statement.pdf`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L370 — SPOJ #7029 CLOSEST "Closest Triple" [difficulty: medium]: `https://www.spoj.com/problems/CLOSEST/`
+- [Finding the nearest pair of points](docs/geometry/nearest_points.md) L371 — TIMUS 1514 National Park [difficulty: medium]: `https://acm.timus.ru/problem.aspx?space=1&num=1514`
+- [Delaunay triangulation and Voronoi diagram](docs/geometry/delaunay.md) L310 — TIMUS 1504 Good Manners: `http://acm.timus.ru/problem.aspx?space=1&num=1504`
+- [Delaunay triangulation and Voronoi diagram](docs/geometry/delaunay.md) L311 — TIMUS 1520 Empire Strikes Back: `http://acm.timus.ru/problem.aspx?space=1&num=1520`
+- [Delaunay triangulation and Voronoi diagram](docs/geometry/delaunay.md) L312 — SGU 383 Caravans: `https://codeforces.com/problemsets/acmsguru/problem/99999/383`
+- [Vertical decomposition](docs/geometry/vertical_decomposition.md) L243 — Codeforces 62C Inquisition: `https://codeforces.com/contest/62/problem/C`
+- [Vertical decomposition](docs/geometry/vertical_decomposition.md) L244 — Codeforces 107E Darts: `https://codeforces.com/contest/107/problem/E`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L270 — Codechef - Animesh decides to settle down: `https://www.codechef.com/problems/CHN02`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L271 — POJ - How I mathematician Wonder What You Are!: `http://poj.org/problem?id=3130`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L272 — POJ - Rotating Scoreboard: `http://poj.org/problem?id=3335`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L273 — POJ - Video Surveillance: `http://poj.org/problem?id=1474`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L274 — POJ - Art Gallery: `http://poj.org/problem?id=1279`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L275 — POJ - Uyuw's Concert: `http://poj.org/problem?id=2451`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L279 — POJ - Most Distant Point from the Sea - Medium: `http://poj.org/problem?id=3525`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L280 — Baekjoon - Jeju's Island - Same as above but seemingly stronger test cases: `https://www.acmicpc.net/problem/3903`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L281 — POJ - Feng Shui - Medium: `http://poj.org/problem?id=3384`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L282 — POJ - Triathlon - Medium/hard: `http://poj.org/problem?id=1755`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L283 — DMOJ - Arrow - Medium/hard: `https://dmoj.ca/problem/ccoprep3p3`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L284 — POJ - Jungle Outpost - Hard: `http://poj.org/problem?id=3968`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L285 — Codeforces - Jungle Outpost (alternative link, problem J) - Hard: `https://codeforces.com/gym/101309/attachments?mobile=false`
+- [Half-plane intersection - S&I Algorithm in O(N log N)](docs/geometry/halfplane-intersection.md) L286 — Yandex - Asymmetry Value (need virtual contest to see, problem F) - Very Hard: `https://contest.yandex.com/contest/2540/enter/`
+- [Manhattan Distance](docs/geometry/manhattan-distance.md) L184 — AtCoder Beginner Contest 178E - Dist Max: `https://atcoder.jp/contests/abc178/tasks/abc178_e`
+- [Manhattan Distance](docs/geometry/manhattan-distance.md) L185 — CodeForces 1093G - Multidimensional Queries: `https://codeforces.com/contest/1093/problem/G`
+- [Manhattan Distance](docs/geometry/manhattan-distance.md) L186 — CodeForces 944F - Game with Tokens: `https://codeforces.com/contest/944/problem/F`
+- [Manhattan Distance](docs/geometry/manhattan-distance.md) L187 — AtCoder Code Festival 2017D - Four Coloring: `https://atcoder.jp/contests/code-festival-2017-quala/tasks/code_festival_2017_quala_d`
+- [Manhattan Distance](docs/geometry/manhattan-distance.md) L188 — The 2023 ICPC Asia EC Regionals Online Contest (I) - J. Minimum Manhattan Distance: `https://codeforces.com/gym/104639/problem/J`
+- [Manhattan Distance](docs/geometry/manhattan-distance.md) L189 — Petrozavodsk Winter Training Camp 2016 Contest 4 - B. Airports: `https://codeforces.com/group/eqgxxTNwgd/contest/100959/attachments`
+- [Minimum Enclosing Circle](docs/geometry/enclosing-circle.md) L209 — Library Checker - Minimum Enclosing Circle: `https://judge.yosupo.jp/problem/minimum_enclosing_circle`
+- [Minimum Enclosing Circle](docs/geometry/enclosing-circle.md) L210 — BOI 2002 - Aliens: `https://www.spoj.com/problems/ALIENS`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L162 — SPOJ: AKBAR: `http://spoj.com/problems/AKBAR`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L163 — SPOJ: NAKANJ: `http://www.spoj.com/problems/NAKANJ/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L164 — SPOJ: WATER: `http://www.spoj.com/problems/WATER`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L165 — SPOJ: MICE AND MAZE: `http://www.spoj.com/problems/MICEMAZE/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L166 — Timus: Caravans: `http://acm.timus.ru/problem.aspx?space=1&num=2034`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L167 — DevSkill - Holloween Party (archived): `http://web.archive.org/web/20200930162803/http://www.devskill.com/CodingProblems/ViewProblem/60`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L168 — DevSkill - Ohani And The Link Cut Tree (archived): `http://web.archive.org/web/20170216192002/http://devskill.com:80/CodingProblems/ViewProblem/150`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L169 — SPOJ - Spiky Mazes: `http://www.spoj.com/problems/SPIKES/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L170 — SPOJ - Four Chips (hard): `http://www.spoj.com/problems/ADV04F1/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L171 — SPOJ - Inversion Sort: `http://www.spoj.com/problems/INVESORT/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L172 — Codeforces - Shortest Path: `http://codeforces.com/contest/59/problem/E`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L173 — SPOJ - Yet Another Multiple Problem: `http://www.spoj.com/problems/MULTII/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L174 — UVA 11392 - Binary 3xType Multiple: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2387`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L175 — UVA 10968 - KuPellaKeS: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1909`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L176 — Codeforces - Police Stations: `http://codeforces.com/contest/796/problem/D`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L177 — Codeforces - Okabe and City: `http://codeforces.com/contest/821/problem/D`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L178 — SPOJ - Find the Treasure: `http://www.spoj.com/problems/DIGOKEYS/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L179 — Codeforces - Bear and Forgotten Tree 2: `http://codeforces.com/contest/653/problem/E`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L180 — Codeforces - Cycle in Maze: `http://codeforces.com/contest/769/problem/C`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L181 — UVA - 11312 - Flipping Frustration: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2287`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L182 — SPOJ - Ada and Cycle: `http://www.spoj.com/problems/ADACYCLE/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L183 — CSES - Labyrinth: `https://cses.fi/problemset/task/1193`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L184 — CSES - Message Route: `https://cses.fi/problemset/task/1667/`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L185 — CSES - Monsters: `https://cses.fi/problemset/task/1194`
+- [Breadth First Search](docs/graph/breadth-first-search.md) L186 — UVA 704 - Colour Hash: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=9&page=show_problem&problem=645`
+- [Depth First Search](docs/graph/depth-first-search.md) L131 — SPOJ: ABCPATH: `http://www.spoj.com/problems/ABCPATH/`
+- [Depth First Search](docs/graph/depth-first-search.md) L132 — SPOJ: EAGLE1: `http://www.spoj.com/problems/EAGLE1/`
+- [Depth First Search](docs/graph/depth-first-search.md) L133 — Codeforces: Kefa and Park: `http://codeforces.com/problemset/problem/580/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L134 — Timus:Werewolf: `http://acm.timus.ru/problem.aspx?space=1&num=1242`
+- [Depth First Search](docs/graph/depth-first-search.md) L135 — Timus:Penguin Avia: `http://acm.timus.ru/problem.aspx?space=1&num=1709`
+- [Depth First Search](docs/graph/depth-first-search.md) L136 — Timus:Two Teams: `http://acm.timus.ru/problem.aspx?space=1&num=1106`
+- [Depth First Search](docs/graph/depth-first-search.md) L137 — SPOJ - Ada and Island: `http://www.spoj.com/problems/ADASEA/`
+- [Depth First Search](docs/graph/depth-first-search.md) L138 — UVA 657 - The die is cast: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=598`
+- [Depth First Search](docs/graph/depth-first-search.md) L139 — SPOJ - Sheep: `http://www.spoj.com/problems/KOZE/`
+- [Depth First Search](docs/graph/depth-first-search.md) L140 — SPOJ - Path of the Rightenous Man: `http://www.spoj.com/problems/RIOI_2_3/`
+- [Depth First Search](docs/graph/depth-first-search.md) L141 — SPOJ - Validate the Maze: `http://www.spoj.com/problems/MAKEMAZE/`
+- [Depth First Search](docs/graph/depth-first-search.md) L142 — SPOJ - Ghosts having Fun: `http://www.spoj.com/problems/GHOSTS/`
+- [Depth First Search](docs/graph/depth-first-search.md) L143 — Codeforces - Underground Lab: `http://codeforces.com/contest/781/problem/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L144 — DevSkill - Maze Tester (archived): `http://web.archive.org/web/20200319103915/https://www.devskill.com/CodingProblems/ViewProblem/3`
+- [Depth First Search](docs/graph/depth-first-search.md) L145 — DevSkill - Tourist (archived): `http://web.archive.org/web/20190426175135/https://devskill.com/CodingProblems/ViewProblem/17`
+- [Depth First Search](docs/graph/depth-first-search.md) L146 — Codeforces - Anton and Tree: `http://codeforces.com/contest/734/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L147 — Codeforces - Transformation: From A to B: `http://codeforces.com/contest/727/problem/A`
+- [Depth First Search](docs/graph/depth-first-search.md) L148 — Codeforces - One Way Reform: `http://codeforces.com/contest/723/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L149 — Codeforces - Centroids: `http://codeforces.com/contest/709/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L150 — Codeforces - Generate a String: `http://codeforces.com/contest/710/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L151 — Codeforces - Broken Tree: `http://codeforces.com/contest/758/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L152 — Codeforces - Dasha and Puzzle: `http://codeforces.com/contest/761/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L153 — Codeforces - Making genome In Berland: `http://codeforces.com/contest/638/problem/B`
+- [Depth First Search](docs/graph/depth-first-search.md) L154 — Codeforces - Road Improvement: `http://codeforces.com/contest/638/problem/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L155 — Codeforces - Garland: `http://codeforces.com/contest/767/problem/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L156 — Codeforces - Labeling Cities: `http://codeforces.com/contest/794/problem/D`
+- [Depth First Search](docs/graph/depth-first-search.md) L157 — Codeforces - Send the Fool Further!: `http://codeforces.com/contest/802/problem/J1`
+- [Depth First Search](docs/graph/depth-first-search.md) L158 — Codeforces - The tag Game: `http://codeforces.com/contest/813/problem/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L159 — Codeforces - Leha and Another game about graphs: `http://codeforces.com/contest/841/problem/D`
+- [Depth First Search](docs/graph/depth-first-search.md) L160 — Codeforces - Shortest path problem: `http://codeforces.com/contest/845/problem/G`
+- [Depth First Search](docs/graph/depth-first-search.md) L161 — Codeforces - Upgrading Tree: `http://codeforces.com/contest/844/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L162 — Codeforces - From Y to Y: `http://codeforces.com/contest/849/problem/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L163 — Codeforces - Chemistry in Berland: `http://codeforces.com/contest/846/problem/E`
+- [Depth First Search](docs/graph/depth-first-search.md) L164 — Codeforces - Wizards Tour: `http://codeforces.com/contest/861/problem/F`
+- [Depth First Search](docs/graph/depth-first-search.md) L165 — Codeforces - Ring Road: `http://codeforces.com/contest/24/problem/A`
+- [Depth First Search](docs/graph/depth-first-search.md) L166 — Codeforces - Mail Stamps: `http://codeforces.com/contest/29/problem/C`
+- [Depth First Search](docs/graph/depth-first-search.md) L167 — Codeforces - Ant on the Tree: `http://codeforces.com/contest/29/problem/D`
+- [Depth First Search](docs/graph/depth-first-search.md) L168 — SPOJ - Cactus: `http://www.spoj.com/problems/CAC/`
+- [Depth First Search](docs/graph/depth-first-search.md) L169 — SPOJ - Mixing Chemicals: `http://www.spoj.com/problems/AMR10J/`
+- [Finding Connected Components](docs/graph/search-for-connected-components.md) L105 — SPOJ: CT23E: `http://www.spoj.com/problems/CT23E/`
+- [Finding Connected Components](docs/graph/search-for-connected-components.md) L106 — CODECHEF: GERALD07: `https://www.codechef.com/MARCH14/problems/GERALD07`
+- [Finding Connected Components](docs/graph/search-for-connected-components.md) L107 — CSES : Building Roads: `https://cses.fi/problemset/task/1666`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L100 — UVA #796 "Critical Links": `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L101 — UVA #610 "Street Directions": `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=551`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L102 — Case of the Computer Network (Codeforces Round #310 Div. 1 E): `http://codeforces.com/problemset/problem/555/E`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L103 — UVA 12363 - Hedge Mazes: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3785`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L104 — UVA 315 - Network: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=251`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L105 — GYM - Computer Network (J): `http://codeforces.com/gym/100114`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L106 — SPOJ - King Graffs Defense: `http://www.spoj.com/problems/GRAFFDEF/`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L107 — SPOJ - Critical Edges: `http://www.spoj.com/problems/EC_P/`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L108 — Codeforces - Break Up: `http://codeforces.com/contest/700/problem/C`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L109 — Codeforces - Tourist Reform: `http://codeforces.com/contest/732/problem/F`
+- [Finding Bridges in O(N+M)](docs/graph/bridge-searching.md) L110 — Codeforces - Non-academic problem: `https://codeforces.com/contest/1986/problem/F`
+- [Finding Articulation Points in O(N+M)](docs/graph/cutpoints.md) L89 — UVA #10199 "Tourist Guide": `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=13&page=show_problem&problem=1140`
+- [Finding Articulation Points in O(N+M)](docs/graph/cutpoints.md) L90 — UVA #315 "Network": `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=5&page=show_problem&problem=251`
+- [Finding Articulation Points in O(N+M)](docs/graph/cutpoints.md) L91 — SPOJ - Submerging Islands: `http://www.spoj.com/problems/SUBMERGE/`
+- [Finding Articulation Points in O(N+M)](docs/graph/cutpoints.md) L92 — Codeforces - Cutting Figure: `https://codeforces.com/problemset/problem/193/A`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L406 — SPOJ - Good Travels: `http://www.spoj.com/problems/GOODA/`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L407 — SPOJ - Lego: `http://www.spoj.com/problems/LEGO/`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L408 — Codechef - Chef and Round Run: `https://www.codechef.com/AUG16/problems/CHEFRRUN`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L409 — UVA - 11838 - Come and Go: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2938`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L410 — UVA 247 - Calling Circles: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=183`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L411 — UVA 13057 - Prove Them All: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4955`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L412 — UVA 12645 - Water Supply: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4393`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L413 — UVA 11770 - Lighting Away: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2870`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L414 — UVA 12926 - Trouble in Terrorist Town: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=862&page=show_problem&problem=4805`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L415 — UVA 11324 - The Largest Clique: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2299`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L416 — UVA 11709 - Trust groups: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2756`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L417 — UVA 12745 - Wishmaster: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4598`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L418 — SPOJ - True Friends: `http://www.spoj.com/problems/TFRIENDS/`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L419 — SPOJ - Capital City: `http://www.spoj.com/problems/CAPCITY/`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L420 — Codeforces - Scheme: `http://codeforces.com/contest/22/problem/E`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L421 — SPOJ - Ada and Panels: `http://www.spoj.com/problems/ADAPANEL/`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L422 — CSES - Flight Routes Check: `https://cses.fi/problemset/task/1682`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L423 — CSES - Planets and Kingdoms: `https://cses.fi/problemset/task/1683`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L424 — CSES - Coin Collector: `https://cses.fi/problemset/task/1686`
+- [Strongly Connected Components and Condensation Graph](docs/graph/strongly-connected-components.md) L425 — Codeforces - Checkposts: `https://codeforces.com/problemset/problem/427/C`
+- [Strong Orientation](docs/graph/strong-orientation.md) L116 — 26th Polish OI - Osiedla: `https://szkopul.edu.pl/problemset/problem/nldsb4EW1YuZykBlf4lcZL1Y/site/`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L156 — Timus - Ivan's Car: `http://acm.timus.ru/problem.aspx?space=1&num=1930`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L157 — Timus - Sightseeing Trip: `http://acm.timus.ru/problem.aspx?space=1&num=1004`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L158 — SPOJ - SHPATH: `http://www.spoj.com/problems/SHPATH/`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L159 — Codeforces - Dijkstra?: `http://codeforces.com/problemset/problem/20/C`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L160 — Codeforces - Shortest Path: `http://codeforces.com/problemset/problem/59/E`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L161 — Codeforces - Jzzhu and Cities: `http://codeforces.com/problemset/problem/449/B`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L162 — Codeforces - The Classic Problem: `http://codeforces.com/problemset/problem/464/E`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L163 — Codeforces - President and Roads: `http://codeforces.com/problemset/problem/567/E`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L164 — Codeforces - Complete The Graph: `http://codeforces.com/problemset/problem/715/B`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L165 — TopCoder - SkiResorts: `https://community.topcoder.com/stat?c=problem_statement&pm=12468`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L166 — TopCoder - MaliciousPath: `https://community.topcoder.com/stat?c=problem_statement&pm=13596`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L167 — SPOJ - Ada and Trip: `http://www.spoj.com/problems/ADATRIP/`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L168 — LA - 3850 - Here We Go(relians) Again: `https://vjudge.net/problem/UVALive-3850`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L169 — GYM - Destination Unknown (D): `http://codeforces.com/gym/100625`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L170 — UVA 12950 - Even Obsession: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=4829`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L171 — GYM - Journey to Grece (A): `http://codeforces.com/gym/100753`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L172 — UVA 13030 - Brain Fry: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=866&page=show_problem&problem=4918`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L173 — UVA 1027 - Toll: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3468`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L174 — UVA 11377 - Airport Setup: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2372`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L175 — Codeforces - Dynamic Shortest Path: `http://codeforces.com/problemset/problem/843/D`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L176 — UVA 11813 - Shopping: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2913`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L177 — UVA 11833 - Route Change: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=226&page=show_problem&problem=2933`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L178 — SPOJ - Easy Dijkstra Problem: `http://www.spoj.com/problems/EZDIJKST/en/`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L179 — LA - 2819 - Cave Raider: `https://vjudge.net/problem/UVALive-2819`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L180 — UVA 12144 - Almost Shortest Path: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3296`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L181 — UVA 12047 - Highest Paid Toll: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3198`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L182 — UVA 11514 - Batman: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2509`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L183 — Codeforces - Team Rocket Rises Again: `http://codeforces.com/contest/757/problem/F`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L184 — UVA - 11338 - Minefield: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2313`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L185 — UVA 11374 - Airport Express: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2369`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L186 — UVA 11097 - Poor My Problem: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2038`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L187 — UVA 13172 - The music teacher: `https://uva.onlinejudge.org/index.php?option=onlinejudge&Itemid=8&page=show_problem&problem=5083`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L188 — Codeforces - Dirty Arkady's Kitchen: `http://codeforces.com/contest/827/problem/F`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L189 — SPOJ - Delivery Route: `http://www.spoj.com/problems/DELIVER/`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L190 — SPOJ - Costly Chess: `http://www.spoj.com/problems/CCHESS/`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L191 — CSES - Shortest Routes 1: `https://cses.fi/problemset/task/1671`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L192 — CSES - Flight Discount: `https://cses.fi/problemset/task/1195`
+- [Dijkstra - finding shortest paths from given vertex](docs/graph/dijkstra.md) L193 — CSES - Flight Routes: `https://cses.fi/problemset/task/1196`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L264 — E-OLYMP #1453 "Ford-Bellman" [difficulty: low]: `https://www.e-olymp.com/en/problems/1453`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L265 — UVA #423 "MPI Maelstrom" [difficulty: low]: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=364`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L266 — UVA #534 "Frogger" [difficulty: medium]: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=7&page=show_problem&problem=475`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L267 — UVA #10099 "The Tourist Guide" [difficulty: medium]: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=12&page=show_problem&problem=1040`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L268 — UVA #515 "King" [difficulty: medium]: `http://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=456`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L269 — UVA 12519 - The Farnsworth Parabox: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3964`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L272 — CSES - High Score: `https://cses.fi/problemset/task/1673`
+- [Bellman-Ford - finding shortest paths with negative weights](docs/graph/bellman_ford.md) L273 — CSES - Cycle Finding: `https://cses.fi/problemset/task/1197`
+- [0-1 BFS](docs/graph/01_bfs.md) L99 — Labyrinth: `https://codeforces.com/contest/1063/problem/B`
+- [0-1 BFS](docs/graph/01_bfs.md) L100 — KATHTHI: `http://www.spoj.com/problems/KATHTHI/`
+- [0-1 BFS](docs/graph/01_bfs.md) L101 — DoNotTurn: `https://community.topcoder.com/stat?c=problem_statement&pm=10337`
+- [0-1 BFS](docs/graph/01_bfs.md) L102 — Ocean Currents: `https://onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2620`
+- [0-1 BFS](docs/graph/01_bfs.md) L103 — Olya and Energy Drinks: `https://codeforces.com/problemset/problem/877/D`
+- [0-1 BFS](docs/graph/01_bfs.md) L104 — Three States: `https://codeforces.com/problemset/problem/590/C`
+- [0-1 BFS](docs/graph/01_bfs.md) L105 — Colliding Traffic: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2621`
+- [0-1 BFS](docs/graph/01_bfs.md) L106 — CHamber of Secrets: `https://codeforces.com/problemset/problem/173/B`
+- [0-1 BFS](docs/graph/01_bfs.md) L107 — Spiral Maximum: `https://codeforces.com/problemset/problem/173/C`
+- [0-1 BFS](docs/graph/01_bfs.md) L108 — Minimum Cost to Make at Least One Valid Path in a Grid: `https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L143 — UVA: Page Hopping: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=762`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L144 — SPOJ: Possible Friends: `http://www.spoj.com/problems/SOCIALNE/`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L145 — CODEFORCES: Greg and Graph: `http://codeforces.com/problemset/problem/295/B`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L146 — SPOJ: CHICAGO - 106 miles to Chicago: `http://www.spoj.com/problems/CHICAGO/`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L147 — UVA 10724 - Road Construction: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1665`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L148 — UVA  117 - The Postal Worker Rings Once: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=53`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L149 — Codeforces - Traveling Graph: `http://codeforces.com/problemset/problem/21/D`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L150 — UVA - 1198 - The Geodetic Set Problem: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3639`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L151 — UVA - 10048 - Audiophobia: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=989`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L152 — UVA - 125 - Numbering Paths: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=61`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L153 — LOJ - Travel Company: `http://lightoj.com/volume_showproblem.php?problem=1221`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L154 — UVA 423 - MPI Maelstrom: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=364`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L155 — UVA 1416 - Warfare And Logistics: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4162`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L156 — UVA 1233 - USHER: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3674`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L157 — UVA 10793 - The Orc Attack: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1734`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L158 — UVA 10099 The Tourist Guide: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1040`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L159 — UVA 869 - Airline Comparison: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=810`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L160 — UVA 13211 - Geonosis: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=5134`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L161 — SPOJ - Defend the Rohan: `http://www.spoj.com/problems/ROHAAN/`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L162 — Codeforces - Roads in Berland: `http://codeforces.com/contest/25/problem/C`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L163 — Codeforces - String Problem: `http://codeforces.com/contest/33/problem/B`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L164 — GYM - Manic Moving (C): `http://codeforces.com/gym/101223`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L165 — SPOJ - Arbitrage: `http://www.spoj.com/problems/ARBITRAG/`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L166 — UVA - 12179 - Randomly-priced Tickets: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3331`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L167 — LOJ - 1086 - Jogging Trails: `http://lightoj.com/volume_showproblem.php?problem=1086`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L168 — SPOJ - Ingredients: `http://www.spoj.com/problems/INGRED/`
+- [Floyd-Warshall - finding all shortest paths](docs/graph/all-pair-shortest-path-floyd-warshall.md) L169 — CSES - Shortest Routes II: `https://cses.fi/problemset/task/1672`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L116 — SPOJ - Koicost: `http://www.spoj.com/problems/KOICOST/`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L117 — SPOJ - MaryBMW: `http://www.spoj.com/problems/MARYBMW/`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L118 — Codechef - Fullmetal Alchemist: `https://www.codechef.com/ICL2016/problems/ICL16A`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L119 — Codeforces - Edges in MST: `http://codeforces.com/contest/160/problem/D`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L120 — UVA 12176 - Bring Your Own Horse: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3328`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L121 — UVA 10600 - ACM Contest and Blackout: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1541`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L122 — UVA 10724 - Road Construction: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1665`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L123 — Hackerrank - Roads in HackerLand: `https://www.hackerrank.com/contests/june-world-codesprint/challenges/johnland/problem`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L124 — UVA 11710 - Expensive subway: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2757`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L125 — Codechef - Chefland and Electricity: `https://www.codechef.com/problems/CHEFELEC`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L126 — UVA 10307 - Killing Aliens in Borg Maze: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1248`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L127 — Codeforces - Flea: `http://codeforces.com/problemset/problem/32/C`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L128 — Codeforces - Igon in Museum: `http://codeforces.com/problemset/problem/598/D`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L129 — Codeforces - Hongcow Builds a Nation: `http://codeforces.com/problemset/problem/744/A`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L130 — UVA - 908 - Re-connecting Computer Sites: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=849`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L131 — UVA 1208 - Oreon: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3649`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L132 — UVA 1235 - Anti Brute Force Lock: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3676`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L133 — UVA 10034 - Freckles: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=975`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L134 — UVA 11228 - Transportation system: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2169`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L135 — UVA 11631 - Dark roads: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2678`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L136 — UVA 11733 - Airports: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2833`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L137 — UVA 11747 - Heavy Cycle Edges: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2847`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L138 — SPOJ - Blinet: `http://www.spoj.com/problems/BLINNET/`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L139 — SPOJ - Help the Old King: `http://www.spoj.com/problems/IITKWPCG/`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L140 — Codeforces - Hierarchy: `http://codeforces.com/contest/17/problem/B`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L141 — SPOJ - Modems: `https://www.spoj.com/problems/EC_MODE/`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L142 — CSES - Road Reparation: `https://cses.fi/problemset/task/1675`
+- [Minimum Spanning Tree - Kruskal](docs/graph/mst_kruskal.md) L143 — CSES - Road Construction: `https://cses.fi/problemset/task/1676`
+- [Second best Minimum Spanning Tree - Using Kruskal and Lowest Common Ancestor](docs/graph/second_best_mst.md) L204 — Codeforces - Minimum spanning tree for each edge: `https://codeforces.com/problemset/problem/609/E`
+- [Kirchhoff Theorem](docs/graph/kirchhoff-theorem.md) L39 — CODECHEF: Roads in Stars: `https://www.codechef.com/problems/STARROAD`
+- [Kirchhoff Theorem](docs/graph/kirchhoff-theorem.md) L40 — SPOJ: Maze: `http://www.spoj.com/problems/KPMAZE/`
+- [Kirchhoff Theorem](docs/graph/kirchhoff-theorem.md) L41 — CODECHEF: Complement Spanning Trees: `https://www.codechef.com/problems/CSTREE`
+- [Prüfer code](docs/graph/pruefer_code.md) L324 — UVA #10843 - Anne's game: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=20&page=show_problem&problem=1784`
+- [Prüfer code](docs/graph/pruefer_code.md) L325 — Timus #1069 - Prufer Code: `http://acm.timus.ru/problem.aspx?space=1&num=1069`
+- [Prüfer code](docs/graph/pruefer_code.md) L326 — Codeforces - Clues: `http://codeforces.com/contest/156/problem/D`
+- [Prüfer code](docs/graph/pruefer_code.md) L327 — Topcoder - TheCitiesAndRoadsDivTwo: `https://community.topcoder.com/stat?c=problem_statement&pm=10774&rd=14146`
+- [Checking a graph for acyclicity and finding a cycle in O(M)](docs/graph/finding-cycle.md) L132 — AtCoder : Reachability in Functional Graph: `https://atcoder.jp/contests/abc357/tasks/abc357_e`
+- [Checking a graph for acyclicity and finding a cycle in O(M)](docs/graph/finding-cycle.md) L133 — CSES : Round Trip: `https://cses.fi/problemset/task/1669`
+- [Checking a graph for acyclicity and finding a cycle in O(M)](docs/graph/finding-cycle.md) L134 — CSES : Round Trip II: `https://cses.fi/problemset/task/1678/`
+- [Finding a Negative Cycle in the Graph](docs/graph/finding-negative-cycle-in-graph.md) L107 — UVA: Wormholes: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=499`
+- [Finding a Negative Cycle in the Graph](docs/graph/finding-negative-cycle-in-graph.md) L108 — SPOJ: Alice in Amsterdam, I mean Wonderland: `http://www.spoj.com/problems/UCV2013B/`
+- [Finding a Negative Cycle in the Graph](docs/graph/finding-negative-cycle-in-graph.md) L109 — SPOJ: Johnsons Algorithm: `http://www.spoj.com/problems/JHNSN/`
+- [Eulerian Path](docs/graph/euler_path.md) L165 — CSES : Mail Delivery: `https://cses.fi/problemset/task/1691`
+- [Eulerian Path](docs/graph/euler_path.md) L166 — CSES : Teleporters Path: `https://cses.fi/problemset/task/1693`
+- [Eulerian Path](docs/graph/euler_path.md) L167 — Codeforces - Melody: `https://codeforces.com/contest/2110/problem/E`
+- [Eulerian Path](docs/graph/euler_path.md) L168 — Codeforces - Tanya and Password: `https://codeforces.com/contest/508/problem/D`
+- [Lowest Common Ancestor](docs/graph/lca.md) L128 — SPOJ: LCA: `http://www.spoj.com/problems/LCA/`
+- [Lowest Common Ancestor](docs/graph/lca.md) L129 — SPOJ: DISQUERY: `http://www.spoj.com/problems/DISQUERY/`
+- [Lowest Common Ancestor](docs/graph/lca.md) L130 — TIMUS: 1471. Distance in the Tree: `http://acm.timus.ru/problem.aspx?space=1&num=1471`
+- [Lowest Common Ancestor](docs/graph/lca.md) L131 — CODEFORCES: Design Tutorial: Inverse the Problem: `http://codeforces.com/problemset/problem/472/D`
+- [Lowest Common Ancestor](docs/graph/lca.md) L132 — CODECHEF: Lowest Common Ancestor: `https://www.codechef.com/problems/TALCA`
+- [Lowest Common Ancestor](docs/graph/lca.md) L133 — SPOJ - Lowest Common Ancestor: `http://www.spoj.com/problems/LCASQ/`
+- [Lowest Common Ancestor](docs/graph/lca.md) L134 — SPOJ - Ada and Orange Tree: `http://www.spoj.com/problems/ADAORANG/`
+- [Lowest Common Ancestor](docs/graph/lca.md) L135 — DevSkill - Motoku (archived): `http://web.archive.org/web/20200922005503/https://devskill.com/CodingProblems/ViewProblem/141`
+- [Lowest Common Ancestor](docs/graph/lca.md) L136 — UVA 12655 - Trucks: `https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=4384`
+- [Lowest Common Ancestor](docs/graph/lca.md) L137 — Codechef - Pishty and Tree: `https://www.codechef.com/problems/PSHTTR`
+- [Lowest Common Ancestor](docs/graph/lca.md) L138 — UVA - 12533 - Joining Couples: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=441&page=show_problem&problem=3978`
+- [Lowest Common Ancestor](docs/graph/lca.md) L139 — Codechef - So close yet So Far: `https://www.codechef.com/problems/CLOSEFAR`
+- [Lowest Common Ancestor](docs/graph/lca.md) L140 — Codeforces - Drivers Dissatisfaction: `http://codeforces.com/contest/733/problem/F`
+- [Lowest Common Ancestor](docs/graph/lca.md) L141 — UVA 11354 - Bond: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2339`
+- [Lowest Common Ancestor](docs/graph/lca.md) L142 — SPOJ - Query on a tree II: `http://www.spoj.com/problems/QTREE2/`
+- [Lowest Common Ancestor](docs/graph/lca.md) L143 — Codeforces - Best Edge Weight: `http://codeforces.com/contest/828/problem/F`
+- [Lowest Common Ancestor](docs/graph/lca.md) L144 — Codeforces - Misha, Grisha and Underground: `http://codeforces.com/contest/832/problem/D`
+- [Lowest Common Ancestor](docs/graph/lca.md) L145 — SPOJ - Nlogonian Tickets: `http://www.spoj.com/problems/NTICKETS/`
+- [Lowest Common Ancestor](docs/graph/lca.md) L146 — Codeforces - Rowena Rawenclaws Diadem: `http://codeforces.com/contest/855/problem/D`
+- [Lowest Common Ancestor - Binary Lifting](docs/graph/lca_binary_lifting.md) L337 — LeetCode -  Kth Ancestor of a Tree Node: `https://leetcode.com/problems/kth-ancestor-of-a-tree-node`
+- [Lowest Common Ancestor - Binary Lifting](docs/graph/lca_binary_lifting.md) L338 — Codechef - Longest Good Segment: `https://www.codechef.com/problems/LGSEG`
+- [Lowest Common Ancestor - Binary Lifting](docs/graph/lca_binary_lifting.md) L339 — HackerEarth - Optimal Connectivity: `https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/optimal-connectivity-c6ae79ca/`
+- [Maximum flow - Ford-Fulkerson and Edmonds-Karp](docs/graph/edmonds_karp.md) L231 — Codeforces - Array and Operations: `https://codeforces.com/contest/498/problem/c`
+- [Maximum flow - Ford-Fulkerson and Edmonds-Karp](docs/graph/edmonds_karp.md) L232 — Codeforces - Red-Blue Graph: `https://codeforces.com/contest/1288/problem/f`
+- [Maximum flow - Ford-Fulkerson and Edmonds-Karp](docs/graph/edmonds_karp.md) L233 — CSES - Download Speed: `https://cses.fi/problemset/task/1694`
+- [Maximum flow - Ford-Fulkerson and Edmonds-Karp](docs/graph/edmonds_karp.md) L234 — CSES - Police Chase: `https://cses.fi/problemset/task/1695`
+- [Maximum flow - Ford-Fulkerson and Edmonds-Karp](docs/graph/edmonds_karp.md) L235 — CSES - School Dance: `https://cses.fi/problemset/task/1696`
+- [Maximum flow - Ford-Fulkerson and Edmonds-Karp](docs/graph/edmonds_karp.md) L236 — CSES - Distinct Routes: `https://cses.fi/problemset/task/1711`
+- [Maximum flow - Dinic's algorithm](docs/graph/dinic.md) L160 — SPOJ: FASTFLOW: `https://www.spoj.com/problems/FASTFLOW/`
+- [Minimum-cost flow](docs/graph/min_cost_flow.md) L166 — CSES - Task Assignment: `https://cses.fi/problemset/task/2129`
+- [Minimum-cost flow](docs/graph/min_cost_flow.md) L167 — CSES - Grid Puzzle II: `https://cses.fi/problemset/task/2131`
+- [Minimum-cost flow](docs/graph/min_cost_flow.md) L168 — AtCoder - Dream Team: `https://atcoder.jp/contests/abc247/tasks/abc247_g`
+- [Bipartite Graph Check](docs/graph/bipartite-check.md) L52 — SPOJ - BUGLIFE: `http://www.spoj.com/problems/BUGLIFE/`
+- [Bipartite Graph Check](docs/graph/bipartite-check.md) L53 — Codeforces - Beautiful Graph: `https://codeforces.com/contest/1093/problem/D`
+- [Bipartite Graph Check](docs/graph/bipartite-check.md) L54 — Codeforces - Graph Without Long Directed Paths: `https://codeforces.com/contest/1144/problem/F`
+- [Bipartite Graph Check](docs/graph/bipartite-check.md) L55 — Codeforces - String Coloring (easy version): `https://codeforces.com/contest/1296/problem/E1`
+- [Bipartite Graph Check](docs/graph/bipartite-check.md) L56 — CSES : Building Teams: `https://cses.fi/problemset/task/1668`
+- [Bipartite Graph Check](docs/graph/bipartite-check.md) L57 — Codeforces - Alternating Path: `https://codeforces.com/contest/2204/problem/D`
+- [Kuhn's Algorithm - Maximum Bipartite Matching](docs/graph/kuhn_maximum_bipartite_matching.md) L231 — Kattis - Gopher II: `https://open.kattis.com/problems/gopher2`
+- [Kuhn's Algorithm - Maximum Bipartite Matching](docs/graph/kuhn_maximum_bipartite_matching.md) L232 — Kattis - Borders: `https://open.kattis.com/problems/borders`
+- [Hungarian Algorithm](docs/graph/hungarian-algorithm.md) L283 — separate article: `http://e-maxx.ru/algo/vertex_weighted_matching`
+- [Hungarian Algorithm](docs/graph/hungarian-algorithm.md) L305 — UVA - Crime Wave - The Sequel: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1687`
+- [Hungarian Algorithm](docs/graph/hungarian-algorithm.md) L307 — UVA - Warehouse: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1829`
+- [Hungarian Algorithm](docs/graph/hungarian-algorithm.md) L309 — SGU - Beloved Sons: `http://acm.sgu.ru/problem.php?contest=0&problem=210`
+- [Hungarian Algorithm](docs/graph/hungarian-algorithm.md) L311 — UVA - The Great Wall Game: `http://livearchive.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1277`
+- [Hungarian Algorithm](docs/graph/hungarian-algorithm.md) L313 — UVA - Jogging Trails: `http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1237`
+- [Topological Sorting](docs/graph/topological-sort.md) L91 — SPOJ TOPOSORT - Topological Sorting [difficulty: easy]: `http://www.spoj.com/problems/TOPOSORT/`
+- [Topological Sorting](docs/graph/topological-sort.md) L92 — UVA 10305 - Ordering Tasks [difficulty: easy]: `https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1246`
+- [Topological Sorting](docs/graph/topological-sort.md) L93 — UVA 124 - Following Orders [difficulty: easy]: `https://onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=60`
+- [Topological Sorting](docs/graph/topological-sort.md) L94 — UVA 200 - Rare Order [difficulty: easy]: `https://onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=136`
+- [Topological Sorting](docs/graph/topological-sort.md) L95 — Codeforces 510C - Fox and Names [difficulty: easy]: `http://codeforces.com/problemset/problem/510/C`
+- [Topological Sorting](docs/graph/topological-sort.md) L96 — SPOJ RPLA - Answer the boss!: `https://www.spoj.com/problems/RPLA/`
+- [Topological Sorting](docs/graph/topological-sort.md) L97 — CSES - Course Schedule: `https://cses.fi/problemset/task/1679`
+- [Topological Sorting](docs/graph/topological-sort.md) L98 — CSES - Longest Flight Route: `https://cses.fi/problemset/task/1680`
+- [Topological Sorting](docs/graph/topological-sort.md) L99 — CSES - Game Routes: `https://cses.fi/problemset/task/1681`
+- [2-SAT](docs/graph/2SAT.md) L187 — Codeforces: The Door Problem: `http://codeforces.com/contest/776/problem/D`
+- [2-SAT](docs/graph/2SAT.md) L188 — Kattis: Illumination: `https://open.kattis.com/problems/illumination`
+- [2-SAT](docs/graph/2SAT.md) L189 — UVA: Rectangles: `https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3081`
+- [2-SAT](docs/graph/2SAT.md) L190 — Codeforces : Radio Stations: `https://codeforces.com/problemset/problem/1215/F`
+- [2-SAT](docs/graph/2SAT.md) L191 — CSES : Giant Pizza: `https://cses.fi/problemset/task/1684`
+- [2-SAT](docs/graph/2SAT.md) L192 — Codeforces: +-1: `https://codeforces.com/contest/1971/problem/H`
+- [2-SAT](docs/graph/2SAT.md) L193 — Gym: (C) Colorful Village: `https://codeforces.com/gym/104772/problem/C`
+- [2-SAT](docs/graph/2SAT.md) L194 — POI: Renovation: `https://szkopul.edu.pl/problemset/problem/xNjwUvwdHQoQTFBrmyG8vD1O/site/?key=statement`
+- [Heavy-light decomposition](docs/graph/hld.md) L187 — SPOJ - QTREE - Query on a tree: `https://www.spoj.com/problems/QTREE/`
+- [Heavy-light decomposition](docs/graph/hld.md) L188 — CSES - Path Queries II: `https://cses.fi/problemset/task/2134`
+- [Heavy-light decomposition](docs/graph/hld.md) L189 — Codeforces - Subway Lines: `https://codeforces.com/gym/101908/problem/L`
+- [Heavy-light decomposition](docs/graph/hld.md) L190 — Codeforces - Tree Queries: `https://codeforces.com/contest/1254/problem/D`
+- [Heavy-light decomposition](docs/graph/hld.md) L191 — Codeforces - Tree or not Tree: `https://codeforces.com/contest/117/problem/E`
+- [Heavy-light decomposition](docs/graph/hld.md) L192 — Codeforces - The Tree: `https://codeforces.com/contest/1017/problem/G`
+- [Heavy-light decomposition](docs/graph/hld.md) L193 — Balkan OI 2018 - Min-max tree: `https://oj.uz/problem/view/BOI18_minmaxtree`
+- [Centroid decomposition](docs/graph/centroid_decomposition.md) L226 — CSES - Finding a Centroid: `https://cses.fi/problemset/task/2079`
+- [Centroid decomposition](docs/graph/centroid_decomposition.md) L227 — CSES - Fixed-Length Paths II: `https://cses.fi/problemset/task/2081`
+- [Centroid decomposition](docs/graph/centroid_decomposition.md) L228 — Codeforces - Xenia and Tree: `http://codeforces.com/problemset/problem/342/E`
+- [Centroid decomposition](docs/graph/centroid_decomposition.md) L229 — Codeforces - Digit Tree: `http://codeforces.com/contest/716/problem/E`
+- [Centroid decomposition](docs/graph/centroid_decomposition.md) L230 — OJ - Race: `https://oj.uz/problem/view/IOI11_race`
+- [Centroid decomposition](docs/graph/centroid_decomposition.md) L231 — SPOJ - QTREE5: `http://www.spoj.com/problems/QTREE5/`
+- [RMQ task (Range Minimum Query - the smallest element in an interval)](docs/sequences/rmq.md) L40 — SPOJ: Range Minimum Query: `http://www.spoj.com/problems/RMQSQ/`
+- [RMQ task (Range Minimum Query - the smallest element in an interval)](docs/sequences/rmq.md) L41 — CODECHEF: Chef And Array: `https://www.codechef.com/problems/FRMQ`
+- [RMQ task (Range Minimum Query - the smallest element in an interval)](docs/sequences/rmq.md) L42 — Codeforces:  Array Partition: `https://codeforces.com/contest/1454/problem/F`
+- [Search the subsegment with the maximum/minimum sum](docs/others/maximum_average_segment.md) L169 — Russian forum: `http://e-maxx.ru/forum/viewtopic.php?id=410`
+- [K-th order statistic in O(N)](docs/sequences/k-th.md) L75 — Leetcode: Kth Largest Element in an Array: `https://leetcode.com/problems/kth-largest-element-in-an-array/description/`
+- [K-th order statistic in O(N)](docs/sequences/k-th.md) L76 — CODECHEF: Median: `https://www.codechef.com/problems/CD1IT1`
+- [MEX task (Minimal Excluded element in an array)](docs/sequences/mex.md) L122 — AtCoder: Neq Min: `https://atcoder.jp/contests/hhkb2020/tasks/hhkb2020_c`
+- [MEX task (Minimal Excluded element in an array)](docs/sequences/mex.md) L123 — Codeforces: Informatics in MAC: `https://codeforces.com/contest/1935/problem/B`
+- [MEX task (Minimal Excluded element in an array)](docs/sequences/mex.md) L124 — Codeforces: Replace by MEX: `https://codeforces.com/contest/1375/problem/D`
+- [MEX task (Minimal Excluded element in an array)](docs/sequences/mex.md) L125 — Codeforces: Vitya and Strange Lesson: `https://codeforces.com/problemset/problem/842/D`
+- [MEX task (Minimal Excluded element in an array)](docs/sequences/mex.md) L126 — Codeforces: MEX Queries: `https://codeforces.com/contest/817/problem/F`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L217 — KATTIS S-Nim: `https://open.kattis.com/problems/snim`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L218 — CodeForces - Marbles (2018-2019 ACM-ICPC Brazil Subregional): `https://codeforces.com/gym/101908/problem/B`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L219 — KATTIS - Cuboid Slicing Game: `https://open.kattis.com/problems/cuboidslicinggame`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L220 — HackerRank - Tower Breakers, Revisited!: `https://www.hackerrank.com/contests/5-days-of-game-theory/challenges/tower-breakers-2`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L221 — HackerRank - Tower Breakers, Again!: `https://www.hackerrank.com/contests/5-days-of-game-theory/challenges/tower-breakers-3/problem`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L222 — HackerRank - Chessboard Game, Again!: `https://www.hackerrank.com/contests/5-days-of-game-theory/challenges/a-chessboard-game`
+- [Sprague-Grundy theorem. Nim](docs/game_theory/sprague-grundy-nim.md) L223 — Atcoder - ABC368F - Dividing Game: `https://atcoder.jp/contests/abc368/tasks/abc368_f`
+- [Tortoise and Hare Algorithm (Linked List cycle detection)](docs/others/tortoise_and_hare.md) L118 — Linked List Cycle (EASY): `https://leetcode.com/problems/linked-list-cycle/`
+- [Tortoise and Hare Algorithm (Linked List cycle detection)](docs/others/tortoise_and_hare.md) L119 — Happy Number (Easy): `https://leetcode.com/problems/happy-number/`
+- [Tortoise and Hare Algorithm (Linked List cycle detection)](docs/others/tortoise_and_hare.md) L120 — Find the Duplicate Number (Medium): `https://leetcode.com/problems/find-the-duplicate-number/`
+- [Tortoise and Hare Algorithm (Linked List cycle detection)](docs/others/tortoise_and_hare.md) L121 — Linked List Cycle II: `https://leetcode.com/problems/linked-list-cycle-ii/`
+- [15 Puzzle Game: Existence Of The Solution](docs/others/15-puzzle.md) L69 — Hackerrank - N-puzzle: `https://www.hackerrank.com/challenges/n-puzzle`

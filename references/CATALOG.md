@@ -1,0 +1,215 @@
+# 官方导航 / Official navigation
+
+- Algebra
+    - Fundamentals
+        - [Binary Exponentiation / 快速幂](docs/algebra/binary-exp.md)
+        - [Euclidean algorithm for computing the greatest common divisor / 欧几里得算法（最大公约数）](docs/algebra/euclid-algorithm.md)
+        - [Extended Euclidean Algorithm / 扩展欧几里得算法](docs/algebra/extended-euclid-algorithm.md)
+        - [Linear Diophantine Equations / 线性丢番图方程](docs/algebra/linear-diophantine-equation.md)
+        - [Fibonacci Numbers / 斐波那契数](docs/algebra/fibonacci-numbers.md)
+    - Prime numbers
+        - [Sieve of Eratosthenes / 埃拉托斯特尼筛](docs/algebra/sieve-of-eratosthenes.md)
+        - [Linear Sieve / 线性筛](docs/algebra/prime-sieve-linear.md)
+        - [Primality tests / 素性测试](docs/algebra/primality_tests.md)
+        - [Integer factorization / 整数分解](docs/algebra/factorization.md)
+    - Number-theoretic functions
+        - [Euler's totient function / 欧拉函数](docs/algebra/phi-function.md)
+        - [Number of divisors / sum of divisors / 约数个数与约数和](docs/algebra/divisors.md)
+    - Modular arithmetic
+        - [Modular Inverse / 模逆元](docs/algebra/module-inverse.md)
+        - [Linear Congruence Equation / 线性同余方程](docs/algebra/linear_congruence_equation.md)
+        - [Chinese Remainder Theorem / 中国剩余定理](docs/algebra/chinese-remainder-theorem.md)
+        - [Garner's Algorithm / Garner 算法](docs/algebra/garners-algorithm.md)
+        - [Factorial modulo p / 阶乘模 p](docs/algebra/factorial-modulo.md)
+        - [Discrete Log / 离散对数](docs/algebra/discrete-log.md)
+        - [Primitive Root / 原根](docs/algebra/primitive-root.md)
+        - [Discrete Root / 离散根](docs/algebra/discrete-root.md)
+        - [Montgomery Multiplication / 蒙哥马利乘法](docs/algebra/montgomery_multiplication.md)
+    - Number systems
+        - [Balanced Ternary / 平衡三进制](docs/algebra/balanced-ternary.md)
+        - [Gray code / 格雷码](docs/algebra/gray-code.md)
+    - Miscellaneous
+        - [Bit manipulation / 位运算](docs/algebra/bit-manipulation.md)
+        - [Enumerating submasks of a bitmask / 枚举子掩码](docs/algebra/all-submasks.md)
+        - [Arbitrary-Precision Arithmetic / 高精度运算](docs/algebra/big-integer.md)
+        - [Fast Fourier transform / 快速傅里叶变换 FFT](docs/algebra/fft.md)
+        - [Operations on polynomials and series / 多项式与形式幂级数运算](docs/algebra/polynomial.md)
+        - [Continued fractions / 连分数](docs/algebra/continued-fractions.md)
+        - [Factoring Exponentiation / 幂的分解](docs/algebra/factoring-exp.md)
+- Data Structures
+    - Fundamentals
+        - [Minimum Stack / Minimum Queue / 最小栈与最小队列](docs/data_structures/stack_queue_modification.md)
+        - [Sparse Table / 稀疏表 ST 表](docs/data_structures/sparse-table.md)
+    - Trees
+        - [Disjoint Set Union / 并查集 DSU Union-Find](docs/data_structures/disjoint_set_union.md)
+        - [Fenwick Tree / 树状数组 BIT](docs/data_structures/fenwick.md)
+        - [Sqrt Decomposition / 分块](docs/data_structures/sqrt_decomposition.md)
+        - [Segment Tree / 线段树](docs/data_structures/segment_tree.md)
+        - [Treap / Treap 树堆](docs/data_structures/treap.md)
+        - [Sqrt Tree / 平方根树](docs/data_structures/sqrt-tree.md)
+        - [Randomized Heap / 随机化堆](docs/data_structures/randomized_heap.md)
+    - Advanced
+        - [Deleting from a data structure in O(T(n) log n) / 数据结构的对数时间因子删除](docs/data_structures/deleting_in_log_n.md)
+- Dynamic Programming
+    - [Introduction to Dynamic Programming / 动态规划入门](docs/dynamic_programming/intro-to-dp.md)
+    - [Knapsack Problem / 背包问题](docs/dynamic_programming/knapsack.md)
+    - [Longest increasing subsequence / 最长上升子序列 LIS](docs/dynamic_programming/longest_increasing_subsequence.md)
+    - DP optimizations
+        - [Divide and Conquer DP / 分治优化 DP](docs/dynamic_programming/divide-and-conquer-dp.md)
+        - [Knuth's Optimization / Knuth 优化](docs/dynamic_programming/knuth-optimization.md)
+    - Tasks
+        - [Dynamic Programming on Broken Profile. Problem "Parquet" / 轮廓线 DP（铺砖）](docs/dynamic_programming/profile-dynamics.md)
+        - [Finding the largest zero submatrix / 最大全零子矩阵](docs/dynamic_programming/zero_matrix.md)
+- String Processing
+    - Fundamentals
+        - [String Hashing / 字符串哈希](docs/string/string-hashing.md)
+        - [Rabin-Karp for String Matching / Rabin-Karp 字符串匹配](docs/string/rabin-karp.md)
+        - [Prefix function - Knuth-Morris-Pratt / 前缀函数 KMP](docs/string/prefix-function.md)
+        - [Z-function / Z 函数 扩展 KMP](docs/string/z-function.md)
+        - [Suffix Array / 后缀数组 SA](docs/string/suffix-array.md)
+        - [Aho-Corasick algorithm / AC 自动机](docs/string/aho_corasick.md)
+    - Advanced
+        - [Suffix Tree / 后缀树 Ukkonen](docs/string/suffix-tree-ukkonen.md)
+        - [Suffix Automaton / 后缀自动机 SAM](docs/string/suffix-automaton.md)
+        - [Lyndon factorization / Lyndon 分解](docs/string/lyndon_factorization.md)
+    - Tasks
+        - [Expression parsing / 表达式解析](docs/string/expression_parsing.md)
+        - [Manacher's Algorithm - Finding all sub-palindromes in O(N) / Manacher 回文算法](docs/string/manacher.md)
+        - [Finding repetitions / 重复串查找](docs/string/main_lorentz.md)
+- Linear Algebra
+    - Matrices
+        - [Gauss & System of Linear Equations / 高斯消元与线性方程组](docs/linear_algebra/linear-system-gauss.md)
+        - [Gauss & Determinant / 高斯消元求行列式](docs/linear_algebra/determinant-gauss.md)
+        - [Kraut & Determinant / Kraut 行列式](docs/linear_algebra/determinant-kraut.md)
+        - [Rank of a matrix / 矩阵的秩](docs/linear_algebra/rank-matrix.md)
+- Combinatorics
+    - Fundamentals
+        - [Finding Power of Factorial Divisor / 阶乘中的因子次数](docs/algebra/factorial-divisors.md)
+        - [Binomial Coefficients / 二项式系数](docs/combinatorics/binomial-coefficients.md)
+        - [Catalan Numbers / 卡特兰数](docs/combinatorics/catalan-numbers.md)
+    - Techniques
+        - [The Inclusion-Exclusion Principle / 容斥原理](docs/combinatorics/inclusion-exclusion.md)
+        - [Burnside's lemma / Pólya enumeration theorem / Burnside 引理与 Pólya 计数](docs/combinatorics/burnside.md)
+        - [Stars and bars / 隔板法](docs/combinatorics/stars_and_bars.md)
+        - [Generating all K-combinations / 生成所有 K 元组合](docs/combinatorics/generating_combinations.md)
+    - Tasks
+        - [Placing Bishops on a Chessboard / 棋盘主教放置](docs/combinatorics/bishops-on-chessboard.md)
+        - [Balanced bracket sequences / 合法括号序列](docs/combinatorics/bracket_sequences.md)
+        - [Counting labeled graphs / 带标号图计数](docs/combinatorics/counting_labeled_graphs.md)
+- Numerical Methods
+    - Search
+        - [Binary Search / 二分查找](docs/num_methods/binary_search.md)
+        - [Ternary Search / 三分查找](docs/num_methods/ternary_search.md)
+        - [Newton's method for finding roots / 牛顿法求根](docs/num_methods/roots_newton.md)
+        - [Simulated Annealing / 模拟退火](docs/num_methods/simulated_annealing.md)
+    - Integration
+        - [Integration by Simpson's formula / 辛普森积分](docs/num_methods/simpson-integration.md)
+- Geometry
+    - Elementary operations
+        - [Basic Geometry / 基础计算几何](docs/geometry/basic-geometry.md)
+        - [Finding the equation of a line for a segment / 线段所在直线方程](docs/geometry/segment-to-line.md)
+        - [Intersection Point of Lines / 直线交点](docs/geometry/lines-intersection.md)
+        - [Check if two segments intersect / 判断两线段相交](docs/geometry/check-segments-intersection.md)
+        - [Intersection of Segments / 线段交点](docs/geometry/segments-intersection.md)
+        - [Circle-Line Intersection / 圆与直线交点](docs/geometry/circle-line-intersection.md)
+        - [Circle-Circle Intersection / 两圆交点](docs/geometry/circle-circle-intersection.md)
+        - [Common tangents to two circles / 两圆公切线](docs/geometry/tangents-to-two-circles.md)
+        - [Length of the union of segments / 线段并长度](docs/geometry/length-of-segments-union.md)
+    - Polygons
+        - [Oriented area of a triangle / 三角形有向面积](docs/geometry/oriented-triangle-area.md)
+        - [Area of simple polygon / 简单多边形面积](docs/geometry/area-of-simple-polygon.md)
+        - [Check if points belong to the convex polygon in O(log N) / 凸多边形内点判定](docs/geometry/point-in-convex-polygon.md)
+        - [Minkowski sum of convex polygons / 凸多边形闵可夫斯基和](docs/geometry/minkowski.md)
+        - [Pick's Theorem - area of lattice polygons / Pick 定理 格点多边形面积](docs/geometry/picks-theorem.md)
+        - [Lattice points of non-lattice polygon / 非格点多边形中的格点](docs/geometry/lattice-points.md)
+    - Convex hull
+        - [Convex hull construction / 凸包构建](docs/geometry/convex-hull.md)
+        - [Convex hull trick and Li Chao tree / 斜率优化与李超树 CHT](docs/geometry/convex_hull_trick.md)
+    - Sweep-line
+        - [Search for a pair of intersecting segments / 扫描线判断相交线段](docs/geometry/intersecting_segments.md)
+    - Planar graphs
+        - [Finding faces of a planar graph / 平面图的面](docs/geometry/planar.md)
+        - [Point location in O(log N) / 平面点定位](docs/geometry/point-location.md)
+    - Miscellaneous
+        - [Finding the nearest pair of points / 平面最近点对](docs/geometry/nearest_points.md)
+        - [Delaunay triangulation and Voronoi diagram / Delaunay 三角剖分与 Voronoi 图](docs/geometry/delaunay.md)
+        - [Vertical decomposition / 垂直分解](docs/geometry/vertical_decomposition.md)
+        - [Half-plane intersection - S&I Algorithm in O(N log N) / 半平面交](docs/geometry/halfplane-intersection.md)
+        - [Manhattan Distance / 曼哈顿距离](docs/geometry/manhattan-distance.md)
+        - [Minimum Enclosing Circle / 最小覆盖圆](docs/geometry/enclosing-circle.md)
+- Graphs
+    - Graph traversal
+        - [Breadth First Search / 广度优先搜索 BFS](docs/graph/breadth-first-search.md)
+        - [Depth First Search / 深度优先搜索 DFS](docs/graph/depth-first-search.md)
+    - Connected components, bridges, articulations points
+        - [Finding Connected Components / 连通分量](docs/graph/search-for-connected-components.md)
+        - [Finding Bridges in O(N+M) / 桥 割边](docs/graph/bridge-searching.md)
+        - [Finding Bridges Online / 在线找桥](docs/graph/bridge-searching-online.md)
+        - [Finding Articulation Points in O(N+M) / 割点](docs/graph/cutpoints.md)
+        - [Strongly Connected Components and Condensation Graph / 强连通分量 SCC 与缩点图](docs/graph/strongly-connected-components.md)
+        - [Strong Orientation / 强定向](docs/graph/strong-orientation.md)
+    - Single-source shortest paths
+        - [Dijkstra - finding shortest paths from given vertex / Dijkstra 单源最短路](docs/graph/dijkstra.md)
+        - [Dijkstra on sparse graphs / 稀疏图 Dijkstra](docs/graph/dijkstra_sparse.md)
+        - [Bellman-Ford - finding shortest paths with negative weights / Bellman-Ford 负权最短路](docs/graph/bellman_ford.md)
+        - [0-1 BFS / 0-1 BFS](docs/graph/01_bfs.md)
+        - [D´Esopo-Pape algorithm / D’Esopo-Pape 算法](docs/graph/desopo_pape.md)
+    - All-pairs shortest paths
+        - [Floyd-Warshall - finding all shortest paths / Floyd-Warshall 全源最短路](docs/graph/all-pair-shortest-path-floyd-warshall.md)
+        - [Number of paths of fixed length / Shortest paths of fixed length / 固定长度路径计数与最短路](docs/graph/fixed_length_paths.md)
+    - Spanning trees
+        - [Minimum Spanning Tree - Prim's Algorithm / Prim 最小生成树](docs/graph/mst_prim.md)
+        - [Minimum Spanning Tree - Kruskal / Kruskal 最小生成树](docs/graph/mst_kruskal.md)
+        - [Minimum Spanning Tree - Kruskal with Disjoint Set Union / Kruskal 与并查集](docs/graph/mst_kruskal_with_dsu.md)
+        - [Second best Minimum Spanning Tree - Using Kruskal and Lowest Common Ancestor / 次小生成树](docs/graph/second_best_mst.md)
+        - [Kirchhoff Theorem / Kirchhoff 矩阵树定理](docs/graph/kirchhoff-theorem.md)
+        - [Prüfer code / Prüfer 编码](docs/graph/pruefer_code.md)
+    - Cycles
+        - [Checking a graph for acyclicity and finding a cycle in O(M) / 判环与找环](docs/graph/finding-cycle.md)
+        - [Finding a Negative Cycle in the Graph / 负环检测](docs/graph/finding-negative-cycle-in-graph.md)
+        - [Eulerian Path / 欧拉路径](docs/graph/euler_path.md)
+    - Lowest common ancestor
+        - [Lowest Common Ancestor / 最近公共祖先 LCA](docs/graph/lca.md)
+        - [Lowest Common Ancestor - Binary Lifting / 倍增 LCA](docs/graph/lca_binary_lifting.md)
+        - [Lowest Common Ancestor - Farach-Colton and Bender algorithm / Farach-Colton 与 Bender LCA](docs/graph/lca_farachcoltonbender.md)
+        - [Solve RMQ by finding LCA / 通过 LCA 求 RMQ](docs/graph/rmq_linear.md)
+        - [Lowest Common Ancestor - Tarjan's off-line algorithm / Tarjan 离线 LCA](docs/graph/lca_tarjan.md)
+    - Flows and related problems
+        - [Maximum flow - Ford-Fulkerson and Edmonds-Karp / Ford-Fulkerson 与 Edmonds-Karp 最大流](docs/graph/edmonds_karp.md)
+        - [Maximum flow - Push-relabel algorithm / 推送重贴标签最大流](docs/graph/push-relabel.md)
+        - [Maximum flow - Push-relabel algorithm improved / 改进推送重贴标签](docs/graph/push-relabel-faster.md)
+        - [Maximum flow - Dinic's algorithm / Dinic 最大流](docs/graph/dinic.md)
+        - [Maximum flow - MPM algorithm / MPM 最大流](docs/graph/mpm.md)
+        - [Flows with demands / 有上下界的流](docs/graph/flow_with_demands.md)
+        - [Minimum-cost flow / 最小费用流](docs/graph/min_cost_flow.md)
+        - [Assignment problem / 分配问题](docs/graph/Assignment-problem-min-flow.md)
+        - [Minimum cut - Stoer-Wagner algorithm / Stoer-Wagner 最小割](docs/graph/stoer_wagner_mincut.md)
+    - Matchings and related problems
+        - [Bipartite Graph Check / 二分图判定](docs/graph/bipartite-check.md)
+        - [Kuhn's Algorithm - Maximum Bipartite Matching / Kuhn 二分图最大匹配](docs/graph/kuhn_maximum_bipartite_matching.md)
+        - [Hungarian Algorithm / 匈牙利算法](docs/graph/hungarian-algorithm.md)
+    - Miscellaneous
+        - [Topological Sorting / 拓扑排序](docs/graph/topological-sort.md)
+        - [Edge connectivity / Vertex connectivity / 边连通度与点连通度](docs/graph/edge_vertex_connectivity.md)
+        - [Tree painting / 树上染色](docs/graph/tree_painting.md)
+        - [2-SAT / 2-SAT](docs/graph/2SAT.md)
+        - [Heavy-light decomposition / 树链剖分 HLD](docs/graph/hld.md)
+        - [Centroid decomposition / 点分治 重心分解](docs/graph/centroid_decomposition.md)
+- Miscellaneous
+    - Sequences
+        - [RMQ task (Range Minimum Query - the smallest element in an interval) / 区间最小值查询 RMQ](docs/sequences/rmq.md)
+        - [Search the subsegment with the maximum/minimum sum / 最大或最小子段和](docs/others/maximum_average_segment.md)
+        - [K-th order statistic in O(N) / 第 K 小 顺序统计量](docs/sequences/k-th.md)
+        - [MEX task (Minimal Excluded element in an array) / 最小未出现非负整数 MEX](docs/sequences/mex.md)
+    - Game Theory
+        - [Games on arbitrary graphs / 任意图上的博弈](docs/game_theory/games_on_graphs.md)
+        - [Sprague-Grundy theorem. Nim / Sprague-Grundy 定理与 Nim](docs/game_theory/sprague-grundy-nim.md)
+    - Schedules
+        - [Scheduling jobs on one machine / 单机调度](docs/schedules/schedule_one_machine.md)
+        - [Scheduling jobs on two machines / 双机调度](docs/schedules/schedule_two_machines.md)
+        - [Optimal schedule of jobs given their deadlines and durations / 截止时间与工期调度](docs/schedules/schedule-with-completion-duration.md)
+    - Miscellaneous
+        - [Tortoise and Hare Algorithm (Linked List cycle detection) / 龟兔赛跑 链表判环](docs/others/tortoise_and_hare.md)
+        - [Josephus problem / 约瑟夫问题](docs/others/josephus_problem.md)
+        - [15 Puzzle Game: Existence Of The Solution / 15 数码可解性](docs/others/15-puzzle.md)
+        - [The Stern-Brocot Tree and Farey Sequences / Stern-Brocot 树与 Farey 序列](docs/others/stern_brocot_tree_farey_sequences.md)
